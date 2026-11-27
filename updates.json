@@ -9,24 +9,5 @@
       "sha256": "9e54814e20c41e0d2ccc0cb6f45efff224bfc75da2bd213d729bf1ca06f2f22b"
     }
   },
-  "patches": [
-    {
-      "name": "graphics-wifi",
-      "version": "20261127-1448",
-      "build": "1795799839",
-      "description": "Fixes garbled text on older Intel graphics, Wi-Fi turning back off, and the update screen",
-      "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261127-1350-graphics-wifi/lineage-pc-patch-20261127-1350-graphics-wifi.tar",
-      "size": 20858880,
-      "sha256": "85846aa787201942c00f99dfec88ce499f6618a34e1d69160701c73310f8ac7d"
-    },
-    {
-      "name": "apps",
-      "version": "20261127-1555",
-      "build": "1795804333",
-      "description": "Terminal: select, copy and paste with the mouse and a right-click menu. System updates: download speed, time left, resume and faster mirrors",
-      "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261127-1448-apps/lineage-pc-patch-20261127-1448-apps.tar",
-      "size": 2334720,
-      "sha256": "793bff409b9bc1022a5f33df945e2553423cfa97499bc0c48dbd6e026941c39d"
-    }
-  ]
+  "patches": []
 }
