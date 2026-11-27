@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "updates": {
+    "gapps": {
+      "version": "20261127-1218",
+      "build": "1795794498",
+      "url": "",
+      "size": 1943695360,
+      "sha256": "ca5b3b6519a6e75dabbc7a2cbd183f72c2d283527aab9364a25fc46fbd4754f1"
+    }
+  },
+  "patches": []
+}
