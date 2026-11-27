@@ -18,6 +18,24 @@
       "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261127-1350-graphics-wifi/lineage-pc-patch-20261127-1350-graphics-wifi.tar",
       "size": 20858880,
       "sha256": "85846aa787201942c00f99dfec88ce499f6618a34e1d69160701c73310f8ac7d"
+    },
+    {
+      "name": "download-progress",
+      "version": "20261127-1555",
+      "build": "1795804333",
+      "description": "System updates shows the download's speed and time left, resumes it, and moves off slow mirrors",
+      "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261127-1448-download-progress/lineage-pc-patch-20261127-1448-download-progress.tar",
+      "size": 1351680,
+      "sha256": "54c68b207c136412be52769c03924ae7c8054c992dfd30b8c0bcdcf8a5bc3a60"
+    },
+    {
+      "name": "terminal-selection",
+      "version": "20261127-1555",
+      "build": "1795804333",
+      "description": "Terminal: select text with the mouse, copy and paste, right-click menu",
+      "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261127-1448-terminal-selection/lineage-pc-patch-20261127-1448-terminal-selection.tar",
+      "size": 1341440,
+      "sha256": "a804a01f1002245f96404b89a1c4fe2f432105580632ab2158f07c3d189fd999"
     }
   ]
 }

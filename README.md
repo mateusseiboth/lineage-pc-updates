@@ -44,6 +44,9 @@ same screen.
   online and replaces LineageOS's own updater in Settings.
 - **Clipboard:** the panel opens right under its button, and the icon has the size of the icons next to it.
 
+Patches for 20261127-1448: `download-progress` (the download's speed, time left, resume and mirror retry) and
+`terminal-selection` (select, copy and paste in the Terminal, right-click menu).
+
 Patch for 20261127-1350: `graphics-wifi` (the graphics and Wi-Fi fixes, and the update screen).
 
 ### 20261127-1218
