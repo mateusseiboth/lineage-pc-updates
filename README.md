@@ -35,6 +35,22 @@ same screen.
 
 ## Changelog
 
+### 20261127-1835
+
+- **OpenGL in Linux apps:** X11 apps now draw on the GPU (glamor, DRI3 and GLX), with the system's own
+  Xwayland and Mesa, on any distribution and with nothing to install in the container. Steam opens, and
+  games and browsers get hardware acceleration.
+- **Steam and Proton** have what they need from the kernel (System V shared memory and semaphores).
+- **No more screen restarts** when a Linux app shows a GPU buffer: those buffers now display, and one the
+  graphics driver cannot use is skipped instead of restarting the Android interface.
+- **Patches:** a computer with a patch installed no longer stops at boot with a kernel panic, and System
+  updates keeps working with patches installed.
+- **Terminal:** select text with the mouse (double-click a word, triple-click a line), copy and paste with
+  Ctrl+Shift+C and Ctrl+Shift+V, a right-click menu, middle-click paste, and mouse support for programs
+  like vim and htop.
+- **System updates:** the download shows its size, speed and time left, resumes after an interruption,
+  moves off slow mirrors, and can be cancelled.
+
 ### 20261127-1448
 
 - **Older Intel graphics** (2nd generation and older, such as the HD 3000): no more garbled text and
