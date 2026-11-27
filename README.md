@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261127-1448
+
+- **Older Intel graphics** (2nd generation and older, such as the HD 3000): no more garbled text and
+  images, with Mesa 26.1.2's fix.
+- **Wi-Fi** no longer turns back off right after it is turned on on some laptops (Inspiron N5110).
+- **Updates:** the update screen with the capybara now shows at boot; System updates checks for updates
+  online and replaces LineageOS's own updater in Settings.
+- **Clipboard:** the panel opens right under its button, and the icon has the size of the icons next to it.
+
+Patch for 20261127-1350: `graphics-wifi` (the graphics and Wi-Fi fixes, and the update screen).
+
 ### 20261127-1218
 
 - **Updates and patches:** the System updates app installs updates and patches from a file, keeps the
