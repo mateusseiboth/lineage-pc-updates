@@ -35,6 +35,14 @@ same screen.
 
 ## Changelog
 
+### 20261128-0823
+
+- **VMware and VirtualBox:** the graphics driver for their screen is in, so the system no longer stays
+  on a black screen there. Turn on 3D acceleration in the VM's settings ("Accelerate 3D graphics" in
+  VMware; in VirtualBox the VMSVGA graphics controller with "Enable 3D Acceleration").
+- **Taskbar:** with three-button navigation, back, home and recent apps sit at the right end of the
+  taskbar.
+
 ### 20261128-0419
 
 - **New apps:**
