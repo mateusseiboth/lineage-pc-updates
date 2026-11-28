@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20261128-1029
+
+- **Power settings** (Settings > System > Power):
+  - **Performance:** Balanced, Battery saving or Performance, on computers that support it. Battery
+    saver switches to Battery saving by itself.
+  - **Power button:** Sleep, Show power options, Shut down or Do nothing.
+  - **When the lid closes** (laptops): Sleep, Lock the screen or Do nothing. It now sleeps by default,
+    except while an external monitor is connected.
+  - **Protect the battery:** stops charging at 80% on laptops that allow it (also in Settings > Battery).
+- **Power button:** a short press puts the computer to sleep. Before, with a screen lock, it only locked
+  the screen and the screen came back.
+- **On battery** the computer saves power on its own: PCIe links, USB devices that are not keyboards,
+  mice or audio, disks and sound go to their power saving modes, and back when the charger is plugged in.
+
 ### 20261128-0823
 
 - **VMware and VirtualBox:** the graphics driver for their screen is in, so the system no longer stays
