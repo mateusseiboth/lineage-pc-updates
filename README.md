@@ -35,6 +35,18 @@ same screen.
 
 ## Changelog
 
+### 20261128-1319
+
+- **microG edition** is back: a microG ISO and update package next to the GApps ones.
+- **System updates** no longer closes as soon as a download starts.
+- **Storage** in Settings shows the real size of the partition. Before, a system installed in a folder
+  counted its partition twice and rounded the total up (a 40 GB partition showed as 128 GB).
+- **Wi-Fi:** when a laptop's wireless key turns the radio back on, Wi-Fi turns on by itself if it was on.
+- **Bluetooth on older chips** without Bluetooth Low Energy (Bluetooth 2.1/3.0, such as the Atheros
+  AR3011) no longer crashes, so classic Bluetooth can start. This one is a first try.
+- **Installer:** on a disk without an EFI partition it asks to start the computer in Legacy (BIOS) mode
+  instead of putting the boot files on the USB drive.
+
 ### 20261128-1029
 
 - **Power settings** (Settings > System > Power):
