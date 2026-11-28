@@ -37,7 +37,7 @@ same screen.
 
 ### 20261128-1319
 
-- **microG edition** is back: a microG ISO and update package next to the GApps ones.
+- **microG edition:** a microG ISO and update package are now published next to the GApps ones.
 - **System updates** no longer closes as soon as a download starts.
 - **Storage** in Settings shows the real size of the partition. Before, a system installed in a folder
   counted its partition twice and rounded the total up (a 40 GB partition showed as 128 GB).
