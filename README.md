@@ -35,6 +35,27 @@ same screen.
 
 ## Changelog
 
+### 20261128-0419
+
+- **New apps:**
+  - **Printers & scanners:** finds network and USB printers and scanners with no driver, prints and scans.
+    For a printer that needs one, it can install printer drivers on request.
+  - **Disks:** every disk with a map of its partitions; mount, format, rename, create and delete
+    partitions, new partition tables, disk health and disk images.
+  - **Remote desktop:** turn it on in Settings > System > Remote desktop, set a password, and connect from
+    another computer with any RDP app (Windows' Remote Desktop Connection, FreeRDP or CapivaRDP).
+- **Desktop:** the desktop is now a real desktop. Files and folders you put in the Desktop folder show on
+  it, and apps only appear when you add them (right-click an app in the taskbar, then Send to desktop).
+- **Notifications** show as cards in the top right corner for 20 seconds, then go to the notification list.
+- **Media controls in the status bar:** while music or a video plays, the status bar shows what is
+  playing. Click it for play, pause and skip.
+- **Battery percentage** can be shown next to the battery icon (Settings > Battery). Computers without a
+  battery no longer show the Battery entry.
+- **Videos play again** in YouTube and other apps, and the Play Store shows apps that were missing.
+- **Android apps made only for ARM** (arm64) now open and run.
+- **Screen:** fixes in the display driver: a video no longer switches the monitor's refresh rate, and a
+  picture the graphics card cannot show is skipped instead of freezing the screen.
+
 ### 20261127-1835
 
 - **OpenGL in Linux apps:** X11 apps now draw on the GPU (glamor, DRI3 and GLX), with the system's own
