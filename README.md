@@ -35,6 +35,23 @@ same screen.
 
 ## Changelog
 
+### 20261128-1800
+
+- **Persistent live USB:** a new GRUB entry, "LineageOS (persistent: keep data on the USB stick)", keeps
+  apps, settings and files on the stick. The first boot asks how many GB to use and creates
+  `LineageOS/userdata.img` on the stick (Ventoy, or a stick made with Rufus; FAT32 holds at most 4 GB).
+- **Microsoft Surface:** the kernel has linux-surface's patches, so the touch screen and pen (IPTS) can
+  work, and Marvell Wi-Fi shows up as a normal Wi-Fi card. This one is a first try.
+- **Sleep on laptops:** the touchpad and the wired network card no longer wake the computer (the network
+  card aborted every sleep on some laptops), and with the lid closed only the power button or opening the
+  lid wakes it (unless an external monitor is connected).
+- **Videos on AMD graphics:** playing a video in YouTube or Chrome no longer restarts the whole screen
+  on AMD Ryzen graphics (Radeon, Vega and newer).
+- **First start:** instead of a black screen, the first start shows that the system is being prepared.
+- **Files:** names and labels are readable in the dark theme.
+- **Settings:** changing the device name no longer closes Settings.
+- A kernel panic shows the kernel's last messages on screen instead of a blank screen.
+
 ### 20261128-1319
 
 - **microG edition:** a microG ISO and update package are now published next to the GApps ones.
