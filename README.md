@@ -110,3 +110,8 @@ same screen.
 updates this list. The package format is described in the device tree,
 [`docs/UPDATES.md`](https://github.com/mateusseiboth/android_device_pc_x86_64/blob/lineage-24.0/docs/UPDATES.md).
 Add each published version to the changelog above.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE). Copyright 2026 Mateus Seiboth. Third-party code keeps its own
+license (see Credits).
