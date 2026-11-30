@@ -35,6 +35,31 @@ same screen.
 
 ## Changelog
 
+### 20261130-0804
+
+- **Wi-Fi:** adapters whose driver has no separate Wi-Fi Direct device (seen on Atheros cards) connect
+  instead of staying off, and Wi-Fi comes back on by itself after a laptop's Wi-Fi key or switch turns the radio
+  back on.
+- **Single bar:** a new option in Settings > System puts the clock, notifications and quick settings at the
+  right end of the taskbar, so the screen has one bar instead of two.
+- **Microphones:** built-in microphones on HD Audio laptops record (48 kHz stereo, capture unmuted), and the
+  Surface Pro 7 microphones work.
+- **Cameras:** USB webcams show a preview on AMD graphics.
+- **Surface:** the touch screen keeps working after sleep, Type Covers are recognized as real keyboards, and
+  the accelerometer and light sensor (auto-rotate, adaptive brightness) have a sensors HAL.
+- **Disks:** a laptop with "RAID On" (Intel VMD) in the firmware boots the installed system instead of
+  stopping with a kernel panic.
+- **VMware:** with "Accelerate 3D graphics" on, the desktop shows instead of a black screen.
+- **Power:** Settings > Battery has processor and cooling controls (turbo, power limits, fan curves), and
+  Diagnostics shows the GPU, the processor's idle states and the battery's power and temperature.
+- **Task Manager:** a Wakelocks tab lists what keeps the computer awake.
+- **Terminal:** an Android shell (like adb shell), and the Linux containers see the external drives under
+  `/media`.
+- **Bluetooth:** headphones, speakers and keyboards connect with the profiles of a PC.
+- **Fixes:** apps no longer crash when the on-screen keyboard opens in a desktop window; the battery
+  percentage toggle shows the percentage; launcher menus open above the All Apps panel; the media chip has
+  its buttons; kernel panics are saved with the boot logs.
+
 ### 20261128-1800
 
 - **Persistent live USB:** a new GRUB entry, "LineageOS (persistent: keep data on the USB stick)", keeps
