@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261130-1548
+
+- **First start:** a new animated screen shows while the system is prepared. It also shows on the first start after an
+  update, which used to stay black.
+- **Boot log:** Settings > System has a **Boot log** switch. With it off, the LineageOS animation shows while the computer
+  starts. The logs are saved either way.
+- **Kernel panic:** a new screen with the reason in plain words, the function it happened in, the computer and the kernel's
+  last messages in color.
+- **Tablets and detachables:** the on-screen keyboard shows by default, as their firmware often reports a keyboard that
+  is not attached. Turn it off in Settings > System > Keyboard.
+
 ### 20261130-1450
 
 - **Updates:** the system now notices that it was updated. Before, every version had the same fingerprint, so after
