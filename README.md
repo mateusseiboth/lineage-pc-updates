@@ -35,6 +35,25 @@ same screen.
 
 ## Changelog
 
+### 20261130-1450
+
+- **Updates:** the system now notices that it was updated. Before, every version had the same fingerprint, so after
+  an update Android could go on with the previous version's app manifests and permissions. This update fixes it by
+  itself; its first start takes longer than usual.
+- **System update** in Settings opens our updater instead of the Play services screen, which closed right away or
+  said that only the owner can install updates.
+- **Task Manager** no longer closes right after it opens.
+- **Keyboard:** Settings > System > Keyboard has **Show on-screen keyboard**, for tablets that report a physical
+  keyboard that is not attached.
+- **Battery:** the percentage shows after a start, without turning its switch off and on.
+- **Auto-rotate** works on PCs with an accelerometer.
+- **Cameras:** USB webcams open (the rule that allows it was missing). Recording video in the camera app does not
+  work yet.
+- **Apps panel:** an app's long-press menu opens above the panel.
+- **Remote desktop:** the logs no longer contain the first keys and clicks of a session. If you shared logs from an
+  earlier version after typing a password in a remote session, please change it.
+- **Patches:** Android reads the apps again after a patch is applied or removed.
+
 ### 20261130-1306
 
 - **Single bar:** the clock, notifications and status icons now show on the taskbar in the light theme too,
