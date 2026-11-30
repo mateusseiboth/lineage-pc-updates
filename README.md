@@ -35,6 +35,12 @@ same screen.
 
 ## Changelog
 
+### 20261130-1032
+
+- **Terminal:** USB sticks and other external drives now show up in the Linux containers under `/media`
+  (FAT32, exFAT and ext4), can be read and written by the person who owns the container, and go away when
+  the drive is ejected or unplugged.
+
 ### 20261130-0804
 
 - **Wi-Fi:** adapters whose driver has no separate Wi-Fi Direct device (seen on Atheros cards) connect
