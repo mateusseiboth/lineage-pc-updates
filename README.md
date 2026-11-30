@@ -43,13 +43,14 @@ same screen.
 - **Single bar:** a new option in Settings > System puts the clock, notifications and quick settings at the
   right end of the taskbar, so the screen has one bar instead of two.
 - **Microphones:** built-in microphones on HD Audio laptops record (48 kHz stereo, capture unmuted), and the
-  Surface Pro 7 microphones work.
+  microphones of laptops with an Intel audio DSP (SOF), such as the Surface Pro 7, are turned on.
 - **Cameras:** USB webcams show a preview on AMD graphics.
 - **Surface:** the touch screen keeps working after sleep, Type Covers are recognized as real keyboards, and
   the accelerometer and light sensor (auto-rotate, adaptive brightness) have a sensors HAL.
 - **Disks:** a laptop with "RAID On" (Intel VMD) in the firmware boots the installed system instead of
   stopping with a kernel panic.
-- **VMware:** with "Accelerate 3D graphics" on, the desktop shows instead of a black screen.
+- **VMware:** with "Accelerate 3D graphics" on, the desktop shows instead of a black screen, and the mouse works
+  without changing the VM's settings.
 - **Power:** Settings > Battery has processor and cooling controls (turbo, power limits, fan curves), and
   Diagnostics shows the GPU, the processor's idle states and the battery's power and temperature.
 - **Task Manager:** a Wakelocks tab lists what keeps the computer awake.
