@@ -35,6 +35,23 @@ same screen.
 
 ## Changelog
 
+### 20261130-1306
+
+- **Single bar:** the clock, notifications and status icons now show on the taskbar in the light theme too,
+  follow the theme when it changes, the date is no longer cut off, the clock, notifications and quick
+  settings open with a click, and the bar is applied as soon as you sign in.
+- **Taskbar:** no more rounded corners on the wallpaper above the taskbar.
+- **Dark theme:** text in Print and Disks is readable in the dark theme, file type icons in Files are easier
+  to see, and the Terminal's colors are readable in the light theme.
+- **Terminal:** with **Rooted debugging** on in Developer options, the Android shell opens as root for the
+  computer's administrators.
+- **Updates:** after an update, the computer starts the new system right away. Before, GRUB could stop with
+  "kernel is too small" until the previous system was started once. This applies from the next update on:
+  if it happens while installing this one, pick the previous system in the boot menu once, and the update
+  finishes.
+- **Diagnostics (Google apps edition):** a new **Google certification** page shows the device ID (GSF) and
+  how to register it, for when the Play Store says the device is not certified.
+
 ### 20261130-1032
 
 - **Terminal:** USB sticks and other external drives now show up in the Linux containers under `/media`
