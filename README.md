@@ -35,6 +35,19 @@ same screen.
 
 ## Changelog
 
+### 20261201-1121
+
+- **VMware and VirtualBox:** every screen resolution can be picked in Settings > Connected devices > Built-in Screen > Resolution and refresh rate. The list only had the current one, greyed out. Sound has a bigger buffer there, for the stutter.
+- **AC'97 sound cards** (VMware's `es1371` and others) play sound. Their volume used to start muted.
+- **Laptops with an NVIDIA card:** the card powers down when no driver uses it, also with the **NVIDIA** boot entry, so the laptop no longer runs hot.
+- **Battery:** the level always stays between 0 and 100%.
+- **Single bar:** windows start at the top of the screen (there was an empty strip there), and the right end of the bar has the same color as the rest of the taskbar.
+- **Full screen:** a game or a Linux app that asks for full screen covers the whole display, without the window header and the taskbar. The window's layout menu has the **Immersive** option again.
+- **Profile picture:** choosing a picture in Settings > Users opens the crop editor.
+- **Terminal** always opens on the containers page, so the Android shell is there before any distribution is installed.
+- **System updates** also works on computers that start through Ventoy or another boot manager. Install this version once from the USB drive.
+- **Hardware video, first step:** the VA-API drivers for Intel (`iHD`) and for AMD and others (Mesa) are in the system, and `vainfo` lists what the graphics chip decodes and encodes. Apps don't use them yet; that comes in a next version.
+
 ### 20261201-0709
 
 - **Battery:** the level follows the battery every minute, also on laptops whose battery sends no update while it drains. Batteries that report energy instead of charge now show their real capacity, so battery usage works.
