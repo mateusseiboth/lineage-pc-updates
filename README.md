@@ -35,6 +35,13 @@ same screen.
 
 ## Changelog
 
+### 20261201-0709
+
+- **Battery:** the level follows the battery every minute, also on laptops whose battery sends no update while it drains. Batteries that report energy instead of charge now show their real capacity, so battery usage works.
+- **Microphone:** recordings no longer drop out every half second.
+- **Laptops with an NVIDIA card** next to Intel or AMD graphics: the system no longer starts on the NVIDIA card, where the screen kept flashing. NVIDIA cards are not supported yet. The boot menu has a new **NVIDIA** entry that turns nouveau off; on an installed system it shows under more options from the next update on.
+- **Auto-rotate:** tablets whose accelerometer is mounted turned can set the right orientation with the `persist.vendor.pc.sensors.accel_mount_matrix` property (thanks, postadelmaga).
+
 ### 20261130-2136
 
 - Tray icons of Linux apps in the status bar or the single bar, with their menus. Old X11 tray apps show there too.
