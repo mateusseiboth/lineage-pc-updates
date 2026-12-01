@@ -35,6 +35,15 @@ same screen.
 
 ## Changelog
 
+### 20261201-1530
+
+- **Pattern lock:** 4x4, 5x5 and 6x6 patterns unlock the PC. The lock screen always showed a 3x3 grid, so a bigger pattern locked its owner out. If that's you, sign in as guest, update and restart.
+- **Single bar:** in full screen the clock and icons go away with the taskbar, and they come back with it.
+- **Hardware video:** the AMD driver is in the system. It was missing from 20261201-1121, which said otherwise: only Intel's was there. Apps still don't use hardware video; that comes in a next version.
+- **Chromebooks with Intel AVS sound:** the speakers and the built-in microphone are set up at the start.
+- **Disks:** small partitions, such as a 100 to 600 MB EFI partition, can be formatted as FAT32.
+- **System updates:** an intact file is no longer refused as damaged when its image has a certain size.
+
 ### 20261201-1121
 
 - **VMware and VirtualBox:** every screen resolution can be picked in Settings > Connected devices > Built-in Screen > Resolution and refresh rate. The list only had the current one, greyed out. Sound has a bigger buffer there, for the stutter.
