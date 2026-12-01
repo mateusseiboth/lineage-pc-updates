@@ -35,6 +35,18 @@ same screen.
 
 ## Changelog
 
+### 20261130-2136
+
+- Tray icons of Linux apps in the status bar or the single bar, with their menus. Old X11 tray apps show there too.
+- Keyboard language indicator in the status bar or the single bar, with a menu to switch, when there are two or more.
+- Screen recording works (the file was empty).
+- The brightness keys go as low as the slider.
+- System updates works when LineageOS is installed on btrfs. On btrfs, install this version once from the USB drive.
+- The ISO also boots from a stick written in Rufus's ISO mode.
+- Diagnostics > Logs also saves the logs of the last three starts.
+- Surface Go 4, Pro 7+ and Pro 8: kernel fix for the front camera's sensor. The cameras still need a camera HAL.
+- The taskbar no longer crashes when signing in with the single bar.
+
 ### 20261130-1548
 
 - **First start:** a new animated screen shows while the system is prepared. It also shows on the first start after an
