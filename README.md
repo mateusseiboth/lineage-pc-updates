@@ -35,6 +35,18 @@ same screen.
 
 ## Changelog
 
+### 20261202-1346
+
+- **Hardware video:** VP8 and VP9 get enough buffers, and the decoder waits for the app instead of closing, so YouTube no longer restarts it or flashes green. On Intel graphics the picture is right (frames in the tiled layout the driver writes). Tried on a Surface Go 2 and an AMD Ryzen.
+- **GPUs without Vulkan** (an Intel HD 3000, for example): the system no longer tells apps there is Vulkan, so Chromium can start. Not tried on such a PC yet.
+- **USB webcams:** the camera app's video mode no longer crashes (webcams list their fixed frame rates). Not tried with a webcam yet.
+- **Volume buttons on Intel HID tablets** (Surface Go, Surface Pro and others): holding one keeps changing the volume.
+- **Screen lock:** Settings no longer offers Swipe, which had no lock screen.
+- **microG edition:** SafetyNet and DroidGuard are on from the start, so YouTube no longer stops after 60 seconds.
+- **CapivaRDP**, the RDP client, comes with the system.
+
+The patches published for 20261201-2051 (video-intel, webcam-video, volume-hold, no-swipe-lock) are part of this version. Updating removes them.
+
 ### 20261201-2051
 
 - **Hardware video in apps:** videos play on the GPU's video engine: H.264, HEVC, VP8 and VP9, and H.264 recording (screen and camera). It's on for every GPU, but it was only tried on an AMD Ryzen 5600G. If video breaks on your PC, please open an issue; meanwhile `adb shell setprop persist.vendor.pc.hwvideo 0` and a restart put software video back. AV1 stays in software.
