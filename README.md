@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20261202-1919
+
+- **Key mapping for games** (new Key Mapper app): turn keys and the mouse into touches on the screen, per game. Place controls over the game with `Ctrl+Shift+K`: taps, a joystick on WASD or the arrows, and aiming with the mouse (`F1` switches it on and off, the cursor hides while aiming). Several touches work at the same time.
+- **Ad blocking**, in Settings > Network & internet: block ad and tracker domains in every app from lists you add by URL, plus your own allowed and blocked domains. It does not cover browsers that use their own DNS over HTTPS.
+- **Root access**, off by default: Settings > System > Root access (with Developer options on) turns it on, and the Root manager app allows or denies each app, asks the first time and keeps a log.
+- **Network manager**, in Settings > Network & internet and in each app's info page: block Wi-Fi, mobile data, Ethernet, VPN or all networks per app, or only in the background, limit an app's download and upload speed, and see which apps connect where.
+- **Widgets on the desktop** again: right-click the desktop and choose Widgets (#81).
+- **Linux terminal**: downloads and other files from Linux apps land in Android's Download, Movies and other folders (#79). Containers made before this version keep their old folder settings until `~/.config/user-dirs.dirs` is deleted.
+- **Power on Intel**: separate energy settings for P-cores and E-cores on hybrid CPUs, less boosting and deeper idle in power saving and balanced on battery, and a lower GPU speed limit on battery.
+- **Internal eMMC storage** (Chromebooks and small laptops): the system no longer takes the internal disk for a memory card, which could erase its partition table (#85).
+- **Elan touchpad 04f3:009a** (Acer Chromebook Spin 11): tapping to click works (#86).
+
+The patches published for 20261202-1346 (desktop-widgets, linux-folders, emmc-touchpad) are part of this version. Updating removes them.
+
 ### 20261202-1346
 
 - **Hardware video:** VP8 and VP9 get enough buffers, and the decoder waits for the app instead of closing, so YouTube no longer restarts it or flashes green. On Intel graphics the picture is right (frames in the tiled layout the driver writes). Tried on a Surface Go 2 and an AMD Ryzen.
