@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261201-2051
+
+- **Hardware video in apps:** videos play on the GPU's video engine: H.264, HEVC, VP8 and VP9, and H.264 recording (screen and camera). It's on for every GPU, but it was only tried on an AMD Ryzen 5600G. If video breaks on your PC, please open an issue; meanwhile `adb shell setprop persist.vendor.pc.hwvideo 0` and a restart put software video back. AV1 stays in software.
+- **Chromium is the browser:** the desktop build of Chromium, with extensions, replaces Jelly. Jelly's bookmarks and history are not moved. It updates with the system.
+- **Several videos at once:** the screen no longer restarts when many videos or camera buffers are opened together.
+- **Surface touch screen:** touch keeps working after closing the Type Cover.
+- **Surface Go keyboard:** the on-screen keyboard only shows when the Type Cover is detached.
+- **Desktop windows:** maximized windows follow a screen rotation or a resolution change.
+- **Color palette:** a palette taken from the wallpaper survives a restart.
+- **USB webcams:** camera apps can record video.
+
 ### 20261201-1530
 
 - **Pattern lock:** 4x4, 5x5 and 6x6 patterns unlock the PC. The lock screen always showed a 3x3 grid, so a bigger pattern locked its owner out. If that's you, sign in as guest, update and restart.
