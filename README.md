@@ -35,6 +35,16 @@ same screen.
 
 ## Changelog
 
+### 20261203-1328
+
+- **Root access works**: apps get `su` again, the "Allow root access?" prompt shows on your screen, and Settings turns root on for every user (#78).
+- **Password for root**, optional, in the Root manager: allowing root, and changing an app's decision, ask for it (#96).
+- **Ad blocking** in Settings answers in every user, instead of saying it did not respond.
+- **Key Mapper** text is readable in dark mode, and the controls placed over a game read over bright scenes (#95).
+- **Mobile data and GPS** from a laptop's built-in LTE module (Qualcomm modules such as Dell's DW5829e), in Settings > Network & internet > Mobile data. First version, not yet confirmed on a laptop (#94).
+
+The root-fix patch published for 20261203-1052 is part of this version. Updating removes it.
+
 ### 20261203-1052
 
 - **USB for Linux**, in the Terminal app's new USB devices and drives page: share a whole USB device with a container (flashrom, Arduino and similar tools), or give a USB drive to Linux as a whole disk (`fdisk`, `dd`, `mkfs`) and give it back to Android later (#79).
