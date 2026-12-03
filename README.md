@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261203-1052
+
+- **USB for Linux**, in the Terminal app's new USB devices and drives page: share a whole USB device with a container (flashrom, Arduino and similar tools), or give a USB drive to Linux as a whole disk (`fdisk`, `dd`, `mkfs`) and give it back to Android later (#79).
+- **Window buttons in Linux apps**: new containers show minimize, maximize and close in GTK title bars, such as Firefox and GNOME apps (#79).
+- **Network manager** no longer closes as soon as it opens (#78).
+- **Root manager**: the Log tab shows root use again, and clearing it no longer closes the app (#78).
+- **Guest** on the login screen signs in instead of closing the screen.
+- **System updates** shows in the app list and in Settings for every user, instead of Install LineageOS.
+
+The patches published for 20261203-0803 (usb-linux, net-root, login-updates) are part of this version. Updating removes them.
+
 ### 20261203-0803
 
 - **Microphone recordings no longer stutter** on PCs with HD Audio: the audio service no longer swaps parts of a recording for silence, and it reads the sound card often enough not to lose sound (#72).

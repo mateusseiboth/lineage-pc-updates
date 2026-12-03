@@ -2,18 +2,18 @@
  "format": 1,
  "updates": {
   "gapps": {
-   "version": "20261203-0803",
-   "build": "1796298665",
-   "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261203-0803-gapps.tar/download",
-   "size": 2191370240,
-   "sha256": "34b3800065535ef3e66eb90251c99632bcf771b26f32e0ed9567408d17ab0912"
+   "version": "20261203-1052",
+   "build": "1796309157",
+   "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261203-1052-gapps.tar/download",
+   "size": 2191554560,
+   "sha256": "638b586e71eda9a36202f3a1ea77a0c192c36c59217a4661c7ae1a4490bf42b0"
   },
   "microg": {
-   "version": "20261203-0803",
-   "build": "1796298665",
-   "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261203-0803-microg.tar/download",
-   "size": 2116177920,
-   "sha256": "c27aff65932a30b51940d3bdff1464c15cbd204070d5d037dbeedcb0cade7133"
+   "version": "20261203-1052",
+   "build": "1796309157",
+   "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261203-1052-microg.tar/download",
+   "size": 2116362240,
+   "sha256": "94f0c5ee1714436209854ce795874479817584c8a480af5682f923e3f7eccda0"
   }
  },
  "patches": []
