@@ -35,6 +35,18 @@ same screen.
 
 ## Changelog
 
+### 20261203-0803
+
+- **Microphone recordings no longer stutter** on PCs with HD Audio: the audio service no longer swaps parts of a recording for silence, and it reads the sound card often enough not to lose sound (#72).
+- **HP laptops that rebooted during boot** start again: HP's WMI driver loads in the background instead of holding up the boot (#80). A crash in the HD Audio driver during a restart is fixed too.
+- **Picking a user right after boot** on a slow PC no longer restarts the system in a loop (#90).
+- **Passkeys on another device**: signing in with a passkey on your phone (QR code and Bluetooth) works (#91).
+- **Adaptive brightness** on laptops and tablets with a light sensor, in Settings > Display (#93).
+- **Hardware video** stays on by default. `setprop persist.vendor.pc.hwvideo 0` now turns it off completely, at once (#15).
+- **Surface touch screens**: the touch service checks the devices only when they change, instead of every 3 seconds (by RayTrunk).
+
+The patches published for 20261202-1919 (hp-boot, mic-dropouts) are part of this version. Updating removes them.
+
 ### 20261202-1919
 
 - **Key mapping for games** (new Key Mapper app): turn keys and the mouse into touches on the screen, per game. Place controls over the game with `Ctrl+Shift+K`: taps, a joystick on WASD or the arrows, and aiming with the mouse (`F1` switches it on and off, the cursor hides while aiming). Several touches work at the same time.
