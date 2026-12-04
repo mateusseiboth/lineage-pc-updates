@@ -35,6 +35,26 @@ same screen.
 
 ## Changelog
 
+### 20261204-1506
+
+- **Suspend keeps the screen off.** A wake by an alarm no longer turns the screen on, so the PC goes back to sleep instead of staying awake until the screen timeout (#127, #121).
+- **Tablet mode** on PCs with a touchscreen, from a Quick Settings tile or Settings > System. It turns off the built-in keyboard and touchpad and hides them from apps, so games show their touch controls. A 2-in-1 turns it on and off as it folds (#119). New, please tell me how it goes.
+- **Games have sound.** Games that ask for low-latency audio, such as Call of Duty Mobile and other games built on Oboe, played nothing (#119).
+- **Startup menu page** in the installer app, to choose the default system, the wait time, hide entries and remove old installs (#122). New, please tell me how it goes.
+- **The Play Store updates itself.** It no longer gets stuck on "We're updating Google Play for you", and Manage apps loads (#123). Disks and the installer now format ext4 with fs-verity.
+- **Linux apps can create files and folders in the home again**, so Waterfox finds its profile and programs keep their settings (#79).
+- **Single bar**, the clipboard panel opens above its button (#124).
+- **Taskbar window thumbnails** show whole and stay open under the pointer (#105).
+- **No swap read-ahead with zram**, which keeps more apps alive when memory runs low (by postadelmaga, #126).
+- **Apps that ask for fullscreen** (YouTube, games) fill the screen in a desktop window (#78), and the **Terminal** opens the on-screen keyboard on a tablet (#78).
+- **Broadcom Wi-Fi** with the `wl` driver lists networks (#99), the **LTE modem and its GPS** start on Dell and other Qualcomm modules (#94), and some PCs no longer restart several times while booting (#118).
+- **Speakers** play stereo to apps that set up their sound from the output (#119), and the Play Store lists apps and games that need a touchscreen (#119).
+- **System updates** no longer fail with "Something went wrong" when the language has regional preferences (PcInstaller #2).
+
+The patches published for 20261203-2145 are part of this version. Updating removes them.
+
+The next version comes out on December 7 at 20:00 (GMT-4).
+
 ### 20261203-2145
 
 - **Linux apps share Android's folders again**: the home folder in a container is Android's storage, so Download, Documents, Pictures and the rest show up on both sides. In recent versions it came up empty without any message (#79).
