@@ -35,19 +35,20 @@ same screen.
 
 ## Changelog
 
-### 20261203-1945
+### 20261203-2145
 
 - **Linux apps share Android's folders again**: the home folder in a container is Android's storage, so Download, Documents, Pictures and the rest show up on both sides. In recent versions it came up empty without any message (#79).
 - **Copy and paste between Linux and Android apps**, for text and PNG pictures (#79).
 - **Opening windows from Linux apps no longer restarts Android** on Intel graphics: the graphics buffer allocator crashed when two windows asked for buffers at the same time (#79). Not yet confirmed on an Intel PC.
 - **Containers resolve names while a VPN is on**, such as Tailscale or WireGuard (#95). For sound in a container, install PipeWire in it (`sudo apt install pipewire wireplumber pipewire-pulse` on Debian and Ubuntu).
-- **Taskbar**: clicking the icon of the app in focus minimizes it, the right-click menu has Minimize, and hovering a running app shows a thumbnail of each window (#105).
+- **Taskbar**: clicking the icon of the app in focus minimizes it, the right-click menu has Minimize, and hovering a running app shows a thumbnail of each window with its title, keeping its shape; move the pointer onto a thumbnail and click it to bring that window up (#105).
 - **Fullscreen** from the window's title bar is real fullscreen, like F11: the top bar and the taskbar hide and come back at the screen edge. Maximize still fits the window between them (#106).
 - **Files and Text open several windows**, and Text puts the cursor in the editor when it opens (#104).
 - **`Win+L` locks the session**, or goes back to the sign-in screen for a user without a PIN (#102).
 - **Signing in**: a fast login with a PIN now shows the PIN screen (#90), and the app drawer keeps opening after signing in (#101).
 - **The calendar in the status bar** lists your events and opens your calendar app (#107).
 - **`Ctrl+Alt+Delete`** no longer resets the PC on the spot (by ArtemPozharov, #103).
+- **Bluetooth turns on after a warm reboot**: when the kernel leaves the controller's interface open, the Bluetooth service closes it and takes it over, instead of failing and restarting Bluetooth in a loop (#113).
 - **Kernel tuning** (by postadelmaga, #98): compressed swap in RAM (zram, half the RAM, zstd), the BORE scheduler, an MGLRU change that keeps code pages cached, TCP BBR as an option (`setprop persist.vendor.pc.tcp_bbr 1`) and amd-pstate fixes (off by default).
 - **Broadcom 802.11ac Wi-Fi** (BCM4352, BCM4360 and others) through Broadcom's `wl` driver (#99). Not yet confirmed on a Broadcom card.
 - **MacBook Pro 2012/2013 with an NVIDIA GPU** reaches the desktop: nouveau turns on atomic modesetting (#100).
@@ -56,7 +57,7 @@ same screen.
 - **Vulkan on Intel Ivy Bridge to Broadwell** uses the driver that supports them. GPUs with no Vulkan driver (Intel Sandy Bridge and older) have no Vulkan at all, and Chromium needs it there: use Firefox (#1).
 - **For maintainers**: `iso/remaster_iso.py` puts a kernel into an official ISO without building Android (by postadelmaga).
 
-The patches published for 20261203-1328 (broadcom-nvidia, wayland-clipboard2, container-dns, keyguard-login) are part of this version. Updating removes them.
+The patches published for 20261203-1328 (broadcom-nvidia, wayland-clipboard2, container-dns, keyguard-login) and for 20261203-1945 (bluetooth-warmboot) are part of this version. Updating removes them.
 
 ### 20261203-1328
 
