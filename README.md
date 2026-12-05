@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20261205-0826
+
+- **Play Store installs** no longer stay pending (#138).
+- **Surface Pro 9** suspends, and its gyroscope, magnetometer and screen rotation work, with sensors ready right at boot (#128, #129).
+- **Desktop status bar** shows the network traffic and the battery percentage (#79).
+- **Files** can drag a tab out into its own window, copy a file's path and open the Trash, and the desktop has a Trash icon with Empty trash in its menu (#132).
+- **Three-finger swipe up on the desktop** opens the Overview with every window side by side (#135).
+- **Secure Boot through the fallback loader** (`EFI/BOOT/BOOTX64.EFI`) reaches the startup menu instead of the GRUB shell (#137). New, please tell me how it goes.
+- **MacBook Pro Wi-Fi** with the BCM43602 connects without the wrong password error (#100). New, please tell me how it goes.
+
+The patches published for 20261204-1506 are part of this version. Updating removes them.
+
+The next version comes out on December 7 at 20:00 (GMT-4).
+
 ### 20261204-1506
 
 - **Suspend keeps the screen off.** A wake by an alarm no longer turns the screen on, so the PC goes back to sleep instead of staying awake until the screen timeout (#127, #121).
