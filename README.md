@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261205-1908
+
+- **Chrome for desktop works again in the Google apps edition**: in 20261205-1613 the system refused to install it and that edition had no browser (#155).
+- **TalkBack and Google's text-to-speech voices** come with the Google apps edition, so a screen reader is available from the first screen (#156).
+- **Facebook and Instagram play video** on Intel graphics: they use the software decoder, everything else keeps hardware video (#125).
+- **The network traffic shows in the desktop bar** when it is on in Settings (#79).
+- **Files**: a tab dragged out opens its own window, and files dropped on the desktop Trash go to the Trash (#132).
+- **Task Manager** has an overview with every resource's graph, **System updates** fills wide windows, and the **startup menu** can rename entries, add copies with their own boot parameters, reorder them, hide the menu and remember the last choice.
+- **App drawer**: choose the view it opens in, in Home settings.
+- **USB webcam microphones** on desktops, second round (#141).
+
 ### 20261205-1613
 
 - **Downloads come from Cloudflare R2** (download.capivapp.com.br), much faster than SourceForge. The System updates app takes the update from there.
