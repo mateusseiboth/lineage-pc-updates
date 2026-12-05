@@ -9,11 +9,11 @@
       "sha256": "cbde96e7fe897180e2a070663489e08f963e2cf3a305b059500b50550a5a5a7c"
     },
     "microg": {
-      "version": "20261204-1506",
-      "build": "1796409591",
-      "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261204-1506-microg.tar/download",
-      "size": 2117744640,
-      "sha256": "0f956784a03f3de0a7190d03442d5c01f10c811b9e7b23401c9c5cf690332a78"
+      "version": "20261205-0826",
+      "build": "1796432015",
+      "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261205-0826-microg.tar/download",
+      "size": 2095288320,
+      "sha256": "55356fb093798f99722637940d60392f79431b98b481f3ec5a80ce0e44327b59"
     }
   },
   "patches": [
