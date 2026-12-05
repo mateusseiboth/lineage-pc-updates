@@ -35,6 +35,24 @@ same screen.
 
 ## Changelog
 
+### 20261205-1613
+
+- **Downloads come from Cloudflare R2** (download.capivapp.com.br), much faster than SourceForge. The System updates app takes the update from there.
+- **Add-ons** can be installed and removed in **System updates**: the ones published here are listed with an Install button, and a downloaded add-on zip goes in with Apply a patch. Add-ons stay across updates. The first one is **Chrome for desktop** for the microG edition.
+- **The Google apps edition browses with Chrome for desktop**, taken from the Googlebook, instead of our Chromium: H.264, AAC and HEVC videos play (#151). Every edition now declares the feature Google's desktop apps need, so the Play Store, or the Aurora Store on microG, keeps the desktop Chrome updated.
+- **A new look for our apps**: Disks, Network, Task Manager, Diagnostics, Root manager, Key mapper, Text, Remote desktop, Viewer, Printers and scanners, Files and the installer and updates app.
+- **Task Manager** has tabs like a PC's: Processes, Performance, App history, Startup apps, Users, Details and Services.
+- **Files** has a + button for new tabs, a tab dragged onto another Files window joins it, and "Move to Trash" is named like the Trash (#132).
+- **App drawer by category or as tiles, with folders**, next to today's A to Z grid (by postadelmaga, #145).
+- **The notifications panel opens under the bell**, and the clipboard button shows after a restart too.
+- **Suspend uses S3 when the firmware offers it**, which drains much less battery than s2idle on many laptops (#121). New, please tell me how it goes.
+- **The screen stays off on alarm wakes** on more laptops (by postadelmaga, #127).
+- **Call of Duty Mobile** no longer closes after a few minutes (the ARM translator found by postadelmaga), and with Tablet mode on games no longer see the touch screen as a keyboard or controller (#119).
+- **Sound**: speakers on laptops whose sound card uses other control names (#139), and USB webcam microphones on desktops (#141).
+- **MacBook touchpads** scroll and right click with two fingers (#140), and **the arrow keys** no longer turn with the screen on 2-in-1s with a portrait panel; the Chuwi MiniBook X camera is upright (#142).
+
+The patches published for 20261205-0826 are part of this version. Updating removes them.
+
 ### 20261205-0826
 
 - **Play Store installs** no longer stay pending (#138).

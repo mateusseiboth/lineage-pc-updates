@@ -2,18 +2,18 @@
   "format": 1,
   "updates": {
     "gapps": {
-      "version": "20261205-0826",
-      "build": "1796432015",
-      "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261205-0826-gapps.tar/download",
-      "size": 2170777600,
-      "sha256": "ea33fbb84184ef7f0170fd2d4d87ff084013462ff2034c39e14a56d809721d40"
+      "version": "20261205-1613",
+      "build": "1796500555",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261205-1613-gapps.tar",
+      "size": 2173460480,
+      "sha256": "aa835dd3e2b05291bcf9ec9b347b5c74129194f8d6207e650509d132cdeb7cbf"
     },
     "microg": {
-      "version": "20261205-0826",
-      "build": "1796432015",
-      "url": "https://sourceforge.net/projects/capivaos/files/OTA/lineage-pc-update-20261205-0826-microg.tar/download",
-      "size": 2095288320,
-      "sha256": "55356fb093798f99722637940d60392f79431b98b481f3ec5a80ce0e44327b59"
+      "version": "20261205-1613",
+      "build": "1796500555",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261205-1613-microg.tar",
+      "size": 2094561280,
+      "sha256": "61e5796bbfd808c041e2419057a3b9267141c98f07d4806812f4b6378a26f273"
     }
   },
   "patches": [
@@ -30,8 +30,14 @@
   "addons": [
     {
       "name": "chrome",
-      "title": "Chrome",
-      "description": "Google Chrome for desktop, from the Googlebook image.",
+      "title": {
+        "en": "Chrome for desktop",
+        "pt": "Chrome para desktop"
+      },
+      "description": {
+        "en": "Google Chrome for desktop, from the Googlebook. It updates from the Aurora Store.",
+        "pt": "Google Chrome para desktop, do Googlebook. Atualiza pela Aurora Store."
+      },
       "version": "150.0.7871.181",
       "url": "https://download.capivapp.com.br/addon/chrome-150.0.7871.181.zip",
       "size": 333157789,
