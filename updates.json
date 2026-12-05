@@ -16,5 +16,15 @@
       "sha256": "0f956784a03f3de0a7190d03442d5c01f10c811b9e7b23401c9c5cf690332a78"
     }
   },
-  "patches": []
+  "patches": [
+    {
+      "name": "play-store-installs",
+      "version": "20261204-1935",
+      "build": "1796409591",
+      "description": "Play Store installs no longer stay pending (#138)",
+      "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261204-1506-play-store-installs/lineage-pc-patch-20261204-1506-play-store-installs.tar",
+      "size": 10240,
+      "sha256": "f9fe7c5d1138478abb350ae14c63daa3fe336b8a5bccc228a092534d2c774dc1"
+    }
+  ]
 }
