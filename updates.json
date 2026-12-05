@@ -27,5 +27,20 @@
       "sha256": "f9fe7c5d1138478abb350ae14c63daa3fe336b8a5bccc228a092534d2c774dc1"
     }
   ],
-  "addons": []
+  "addons": [
+    {
+      "name": "chrome",
+      "title": "Chrome",
+      "description": "Google Chrome for desktop, from the Googlebook image.",
+      "version": "150.0.7871.181",
+      "url": "https://download.capivapp.com.br/addon/chrome-150.0.7871.181.zip",
+      "size": 333157789,
+      "sha256": "14662c20818b03518bd4fe6b735b309bc96d528b780918d073902cf1ff06c422",
+      "android": 17,
+      "arch": "x86_64",
+      "flavors": [
+        "microg"
+      ]
+    }
+  ]
 }
