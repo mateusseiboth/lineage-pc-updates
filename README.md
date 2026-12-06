@@ -35,6 +35,28 @@ same screen.
 
 ## Changelog
 
+### 20261206-1743
+
+- **The single bar has one button for notifications and status icons**, like Windows 11: it opens the quick settings with the notifications above them (#163).
+- **Classic taskbar layout**: apps start at the left edge, and Back, Home and Overview sit after the status icons. Turn it on in **Settings > System > Taskbar**, which now shows a preview of each layout (#164).
+- **The media player popup on the taskbar can be turned off** (#163).
+- **Overview keeps every window of the desktop inside the Desktop card**, and the touchpad three-finger swipe up follows the fingers (#135, #140).
+- **Tablet mode keeps the volume, power and brightness keys** of a built-in keyboard working (#152).
+- **Touchscreens no longer get stuck** after a touch that never got its release (#136).
+- **Sleep uses S3 when the firmware offers it** (#121).
+- **Sound**: speakers on SoundWire laptops (#162), speakers that stayed silent until the volume changed (#161), and the USB webcam microphone at boot (#141).
+- **Bluetooth**: Qualcomm controllers no longer crash Bluetooth (#146), and keyboards with more than one HID service, like the Brydge 12.3 Pro+, work (#166).
+- **Graphics and video**: Vulkan uses the same GPU that draws the screen (#168), Intel xe GPUs play video without green frames (#160), touching a playing video no longer blacks the screen out, and the laptop panel keeps its brightness control with an external monitor.
+- **Cameras**: a laptop's built-in webcam is the front camera (#172), the Surface Pro 9 camera sensors are found (#130), and the Chuwi MiniBook X keys and webcam work (#142).
+- **MacBook keyboard backlight** works and keeps its level, 2015 keyboards included (#158).
+- **Rotation sensors on HID sensor hubs** show up, as on the Surface Pro 7 (#174).
+- **Deep Doze starts on laptops without a motion sensor**, so a sleeping laptop drains less (#177).
+- **Linux apps**: two-finger touchpad scroll works (#160), and files made in the container can be read by other apps (#173).
+- **Media on FAT, exFAT and NTFS drives** opens in other apps (#175).
+- **Files**: dragging tabs is clearer, and files dragged to the desktop Trash land where they are dropped (#132).
+- **Diagnostics**: logs hide personal information by default (#149), and the network test handles IPv6 gateways (#170).
+- **The calendar button in the clock popup opens the calendar** (#107).
+
 ### 20261205-1908
 
 - **Chrome for desktop works again in the Google apps edition**: in 20261205-1613 the system refused to install it and that edition had no browser (#155).
