@@ -35,6 +35,14 @@ same screen.
 
 ## Changelog
 
+### 20261206-2336
+
+- **The single bar's panel shows the notifications again**: with Quick Settings open, the notifications above them faded out and left an empty card (#182).
+- **Speakers**: the sound levels are set once more when the boot is complete, for laptops whose speakers came up silent (#161).
+- **Settings > System > Status bar** no longer shows the LineageOS options the desktop bars ignore: clock position, the clock's auto hide, quick pulldown, the brightness slider's options and the network traffic position.
+- **QEMU's tablet devices work as a touch screen** in a virtual machine (by gdr2333, #169).
+- **App drawer**: the App Library reads the app categories off the main thread and updates them when an app changes (by postadelmaga).
+
 ### 20261206-1743
 
 - **The single bar has one button for notifications and status icons**, like Windows 11: it opens the quick settings with the notifications above them (#163).
