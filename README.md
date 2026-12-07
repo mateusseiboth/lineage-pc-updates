@@ -35,6 +35,22 @@ same screen.
 
 ## Changelog
 
+### 20261207-1737
+
+- **Network shares in Files**: connect to SMB (Windows and Samba), NFS, SFTP, FTP and WebDAV servers. A connected share shows up as a folder in `mnt` of your storage, so every app can use it.
+- **Pointer style** in **Settings > System > Touchpad & mouse > Mouse**: default, white, with a tail or with a tail in white. Linux apps that ask for a named cursor now show Android's pointer (#165).
+- **Desktop Trash** has a symbolic icon (#165).
+- **Notification center**: the Clear all button responds again, and the classic taskbar's apps button is bigger (#164).
+- **Touch screens** no longer stop responding after a touch that never lifts (#136).
+- **Chrome for desktop** no longer closes a few seconds after it starts (#196).
+- **Speakers on SoundWire laptops** (Dell Latitude 7320 and others) play after the sound card shows up late (#162), and **built-in microphones** that need two channels record (#197).
+- **USB webcam microphones** that need quirks are probed again with them (#141).
+- **TalkBack** works on the user selection screen (#194).
+- **MacBook Pro with two GPUs**: the panel moves to the Intel GPU at boot and the Radeon turns off when it can, and idle AMD discrete GPUs on other laptops can sleep (#189).
+- **Surface Pro 9**: the front camera link is fixed (#130), and the touch screen has its own iptsd settings, like the Surface Pro 7 (#198, #199).
+- **FaceTime HD**: the firmware download works (#185).
+- **The installer** hides the data encryption option and the startup menu no longer remembers the last choice, both until they are fixed (#184, #200).
+
 ### 20261207-0932
 
 - **Auto hide the bars**: a new switch in **Settings > System > Taskbar**, next to Single bar. The bars hide and come back when the pointer reaches the screen edge, and apps and maximized windows use the whole screen (#182).
