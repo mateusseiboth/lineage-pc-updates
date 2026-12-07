@@ -35,6 +35,19 @@ same screen.
 
 ## Changelog
 
+### 20261207-0932
+
+- **Auto hide the bars**: a new switch in **Settings > System > Taskbar**, next to Single bar. The bars hide and come back when the pointer reaches the screen edge, and apps and maximized windows use the whole screen (#182).
+- **Classic taskbar**: it stays on the left with gesture navigation, the app menu opens on the left above its button, it no longer flickers when status icons change, and the apps button has a new icon.
+- **Games and apps that go full screen at launch** no longer close right after opening: the window is resized only after its first frame (#191).
+- **Sound**: playback goes straight to the sound card with a short buffer, without the delay and crackle in emulators and games (#167).
+- **Bluetooth on the Intel 7260**: Classic devices show up when searching (#167).
+- **MacBook fans**: the Cool fan curve in **Settings > System > Power** raises their minimum speed (#189).
+- **MacBook FaceTime HD camera**: the driver is included, and **Diagnostics > Camera** downloads Apple's firmware for it (#185).
+- **Surface Pro 7**: sleep no longer aborts because of the touch screen (#190).
+- **Root access**: while it is off, `su` no longer exists anywhere on the system, so other root tools and root detectors don't find ours.
+- **Data encryption** can be turned on in the installer for a new install, off by default (#186).
+
 ### 20261206-2336
 
 - **The single bar's panel shows the notifications again**: with Quick Settings open, the notifications above them faded out and left an empty card (#182).
