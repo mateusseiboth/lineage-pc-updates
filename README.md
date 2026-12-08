@@ -35,6 +35,21 @@ same screen.
 
 ## Changelog
 
+### 20261208-0310
+
+- **MacBook Pro with two GPUs**: the panel stays on the Radeon at boot again, which fixes the black screen on the MacBookPro11,5. The Intel GPU switch is now an experimental startup menu entry (#189).
+- **Hyper-V**: the drivers for Generation 1 and 2 virtual machines are included (disk, network, keyboard, mouse and display) (#202).
+- **Full screen videos** in the desktop go back to their window when they leave full screen, without the bars on top or a separate card in Overview (#205).
+- **Calendar in the status bar clock** opens events and days in your calendar app, or the store when there is none (#107).
+- **Desktop Trash** takes files dragged from Files (#132), and **Overview** lines window contents up with their frames (#135).
+- **Brydge 12.3 Pro+ touchpad**: tap to click and pointer speed stay right after suspend (by klaudi30i, #166).
+- **Updater**: when the disk is full it says which partition and how much space it needs, and offers to remove the previous system (#206).
+- **Sleep**: only the keyboard, power button and lid wake the PC, so touchpads, sensors, mice and network cards no longer wake it by themselves.
+- **Samsung Galaxy Book 12**: speakers, OLED brightness and a Bluetooth address of its own (#154).
+- **GApps edition**: Google's desktop Camera app replaces Aperture. Aperture no longer crashes on microG (#204).
+- **Wallpaper picker** no longer closes when zooming the preview.
+- **Diagnostics > Save logs** also hides Wi-Fi names and MAC addresses from Wi-Fi scan lines.
+
 ### 20261207-1737
 
 - **Network shares in Files**: connect to SMB (Windows and Samba), NFS, SFTP, FTP and WebDAV servers. A connected share shows up as a folder in `mnt` of your storage, so every app can use it.
