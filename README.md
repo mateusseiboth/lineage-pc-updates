@@ -35,6 +35,19 @@ same screen.
 
 ## Changelog
 
+### 20261208-1904
+
+- **New look for the taskbars**: solid colors, the single bar floats with Back, Home and Overview at the left, the Start button and the apps in the middle and the status area at the right. **Dock mode** (Settings > System > Taskbar) centers the single bar or the two bars' taskbar and sizes it to what it holds. The classic layout has an icon-only Start button. Changing the layout keeps your windows open, in their place and size.
+- **Overview works like GNOME's**: every window spreads over the whole screen in its order on the desktop, with its app icon under it, the title and close button on hover, Clear all at the top right, and arrow keys, Enter and Delete (#205).
+- **32-bit ARM apps** (armeabi-v7a) install and run, next to the 64-bit ARM ones (#208).
+- **Google apps edition**: Google's Text, Calculator, Clock, Calendar, Photos and Viewer from the Googlebook replace ours, and Android doesn't ask which app to use after the update (#204).
+- **CapivaConnect**, off by default (Settings > Connected devices): pair your phone over the local network with the CapivaConnect app and a panel on the status bar shows its battery, media, photos, messages and notifications, with replies from the PC. Files, links and the clipboard go both ways.
+- **Files**: drag a tab out in any direction to its own window, or onto another Files window's tabs. The desktop Trash takes dropped files again, and its icon is a plain grey can (#132, #165).
+- **Hybrid laptops with an Intel and an AMD GPU** draw with the GPU that drives the screen, which fixes the scrambled screen and the restart loop at startup (#192, #209).
+- **MacBook Air 7,2 speakers and microphone** work (#161).
+- **Surface Pro 9 front camera** sends frames again (#130).
+- **Safe graphics**: the first part of the fix for real PCs, where the screen stayed black. Not finished yet.
+
 ### 20261208-1001
 
 - **Chrome, Brave and other Chromium browsers** draw pages again (#167, #196, #210).
