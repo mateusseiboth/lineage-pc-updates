@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261208-1001
+
+- **Chrome, Brave and other Chromium browsers** draw pages again (#167, #196, #210).
+- **High CPU use at idle** is gone: the network shares service kept a core busy, and Files can now connect to it (#212, #162).
+- **Bluetooth on the Intel 7260** stays connected: the adapter no longer sleeps between uses, and a stray controller event no longer crashes Bluetooth (#167).
+- **Hybrid laptops with the screen on the Intel GPU and an AMD GPU** draw with the GPU that drives the screen, which fixes the white screen with bands (#192).
+- **Tablet mode** keeps the volume keys working, and **the screen locks as soon as it turns off**.
+- **Terminal** has a scroll bar for the scrollback.
+- **"Previous system"** in the startup menu boots with matching Wi-Fi and other drivers after a kernel patch (#189).
+- **System update** can reinstall the startup menu, and the startup menu gets larger text on HiDPI screens and a new theme, both from the new ISO (#200, #203).
+
 ### 20261208-0310
 
 - **MacBook Pro with two GPUs**: the panel stays on the Radeon at boot again, which fixes the black screen on the MacBookPro11,5. The Intel GPU switch is now an experimental startup menu entry (#189).
