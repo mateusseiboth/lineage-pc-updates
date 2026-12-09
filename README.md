@@ -35,18 +35,32 @@ same screen.
 
 ## Changelog
 
-### 20261208-1904
+### 20261209-1019
 
 - **New look for the taskbars**: solid colors, the single bar floats with Back, Home and Overview at the left, the Start button and the apps in the middle and the status area at the right. **Dock mode** (Settings > System > Taskbar) centers the single bar or the two bars' taskbar and sizes it to what it holds. The classic layout has an icon-only Start button. Changing the layout keeps your windows open, in their place and size.
 - **Overview works like GNOME's**: every window spreads over the whole screen in its order on the desktop, with its app icon under it, the title and close button on hover, Clear all at the top right, and arrow keys, Enter and Delete (#205).
-- **32-bit ARM apps** (armeabi-v7a) install and run, next to the 64-bit ARM ones (#208).
+- **CapivaConnect**, off by default (Settings > Connected devices): pair your phone over the local network with the CapivaConnect app. A phone button on the taskbar opens its battery, media, photos, messages and notifications, with replies from the PC. Files, links and the clipboard go both ways.
+- **Linux apps**:
+  - each app has its own taskbar icon (#227), with a jump list, App info, Uninstall, search keywords and categories;
+  - Files offers Linux apps in Open with, and links and files opened in Linux go to Android;
+  - Linux notifications show in Android, with their buttons and progress bar;
+  - language, time zone, dark theme, accent color and pointer size follow Android;
+  - Android's fonts, emoji and every script included;
+  - AppImages run;
+  - sound from several containers at once and the microphone;
+  - touch, pinch on the touchpad and pen pressure;
+  - apps that draw their own title bar, like VS Code, get only their own buttons (#226).
+- **32-bit ARM apps** (armeabi-v7a) install and run, next to the 64-bit ARM ones (#208). **Install old apps** (Settings > System) lets apps made for very old Android versions install.
 - **Google apps edition**: Google's Text, Calculator, Clock, Calendar, Photos and Viewer from the Googlebook replace ours, and Android doesn't ask which app to use after the update (#204).
-- **CapivaConnect**, off by default (Settings > Connected devices): pair your phone over the local network with the CapivaConnect app and a panel on the status bar shows its battery, media, photos, messages and notifications, with replies from the PC. Files, links and the clipboard go both ways.
-- **Files**: drag a tab out in any direction to its own window, or onto another Files window's tabs. The desktop Trash takes dropped files again, and its icon is a plain grey can (#132, #165).
-- **Hybrid laptops with an Intel and an AMD GPU** draw with the GPU that drives the screen, which fixes the scrambled screen and the restart loop at startup (#192, #209).
+- **Setup**: the location step asks for Google Location Accuracy on the Google apps edition and for microG's online location service on the microG edition (#224).
+- **Desktop**: choose the icon size, and the grid follows the screen (#223). The Trash takes dropped files again and its icon is a plain grey can (#132, #165).
+- **Files**: drag a tab out in any direction to its own window, or onto another Files window's tabs.
+- **Updates**: an update that doesn't finish starting twice goes back to the previous system by itself. Patches made for another version are left out instead of stopping the start (#232).
+- **Hybrid laptops with an Intel and an AMD GPU** draw with the GPU that drives the screen, which fixes the white or scrambled screen and the restart loop at startup (#192, #209, #233).
+- **Settings** no longer closes in App languages (#219).
+- **Surface Pro 9**: the IR camera works (#228), the front camera sends frames again (#130), and swipes keep going when the finger rolls (#222).
 - **MacBook Air 7,2 speakers and microphone** work (#161).
-- **Surface Pro 9 front camera** sends frames again (#130).
-- **Safe graphics**: the first part of the fix for real PCs, where the screen stayed black. Not finished yet.
+- **Hard drives** use the BFQ scheduler, which keeps the desktop responsive on spinning disks (#229).
 
 ### 20261208-1001
 
