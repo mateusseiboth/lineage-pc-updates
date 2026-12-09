@@ -2,11 +2,11 @@
   "format": 1,
   "updates": {
     "gapps": {
-      "version": "20261209-1019",
-      "build": "1796823882",
-      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261209-1019-gapps.tar",
-      "size": 2350131200,
-      "sha256": "eafe2e483eb2b1605e3c5643319be522f0789cd77abbda119d33e7fd5e7fb1bd"
+      "version": "20261208-1001",
+      "build": "1796735706",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261208-1001-gapps.tar",
+      "size": 2198497280,
+      "sha256": "2612cd7e8b38560387b3540cc1af4e14b53b64806eca86269170b16864361c5f"
     },
     "microg": {
       "version": "20261209-1019",
