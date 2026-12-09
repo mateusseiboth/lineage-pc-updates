@@ -35,6 +35,10 @@ same screen.
 
 ## Changelog
 
+### 20261209-1303 (Google apps edition)
+
+- 20261209-1019 restarted in a loop on the Google apps edition: the Googlebook Clock had no permission allowlist. Fixed (#241).
+
 ### 20261209-1019
 
 - **New look for the taskbars**: solid colors, the single bar floats with Back, Home and Overview at the left, the Start button and the apps in the middle and the status area at the right. **Dock mode** (Settings > System > Taskbar) centers the single bar or the two bars' taskbar and sizes it to what it holds. The classic layout has an icon-only Start button. Changing the layout keeps your windows open, in their place and size.
