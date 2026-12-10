@@ -9,11 +9,11 @@
       "sha256": "b42533e166238e40cb75b5a3a29acc23760eb215f7133f19617ed15306548638"
     },
     "microg": {
-      "version": "20261209-1019",
-      "build": "1796823882",
-      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261209-1019-microg.tar",
-      "size": 2127595520,
-      "sha256": "f9617b740a8a1d605f3ff7fdce20f9dba964fd08d21e11e20b0100ee59a040bf"
+      "version": "20261209-2232",
+      "build": "1796848128",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261209-2232-microg.tar",
+      "size": 2135746560,
+      "sha256": "9d5f9166e43a058975f66b4d7fcf3fedc2a233d916c2b351c89bfb1bef1c9a0f"
     }
   },
   "patches": [
