@@ -35,6 +35,25 @@ same screen.
 
 ## Changelog
 
+### 20261209-2232
+
+- **Glass**: the taskbar, the top bar, the app library and the shade are translucent with blur, in your palette's colors. Settings > System > Taskbar > Transparency and blur turns it off (#248, #164).
+- **Taskbar**: Back, Home and Overview show with gesture navigation too, the Start button has its pill and a divider, the navigation buttons can sit at the left or the right of the two bars, the single bar sits closer to the bottom edge, and the media player can be centered (#249, #164).
+- **Overview**: Clear all at the top right, the windows' own pictures on the cards, no dark corners and no crash on the touchpad swipe (#205).
+- **Shade**: the notification list no longer stays empty after the screen wakes (#245), clicks inside it and Clear all no longer close it on the single bar and the classic layout (#253).
+- **Desktop**: choose the grid's columns and rows (#239), third-party icon packs, touch swipes start only at the screen edges (#243), games open as resizable windows (#240), and a video player in full screen stays in full screen when it shows its controls (#255).
+- **Fonts**: choose the system font, or add your own, in Settings > Display > Font.
+- **External displays**: Mirror built-in display on each display's tab (#242).
+- **HDMI and DisplayPort audio** can be chosen as the output (#250).
+- **Date and time**: Hardware clock in local time, for dual boot with Windows (#252).
+- **Login screen**: an admin can remove a user from its pod (#256).
+- **Video**: HEVC videos with WPP no longer crash the hardware decoder (#259).
+- **Linux apps**: the Android keyboard types into them, file choosers, links, notifications, screenshots and printing go through Android (portals), Chrome for Linux decodes video in hardware, and windows fit their content without a black strip.
+- **Legion Go 2**: controller and trackpad (#236). **Surface Go 2**: LTE modem and every APN field (#238).
+- **NVIDIA**: the pointer and the screen buffers on nouveau (#229).
+- **Startup menu**: your own kernel options that every update keeps, labels that never break inside a word (#203), and a UEFI install on GPT also boots in Legacy mode when it can (#237).
+- **Logs**: the privacy filter hides every Wi-Fi name and MAC address.
+
 ### 20261209-1303 (Google apps edition)
 
 - 20261209-1019 restarted in a loop on the Google apps edition: the Googlebook Clock had no permission allowlist. Fixed (#241).
