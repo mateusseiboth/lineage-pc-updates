@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20261210-0952
+
+- **NVIDIA**: Vulkan on NVK for RTX 20 / GTX 16 and newer, with the GSP firmware those cards need (#257).
+- **Single bar**: Auto hide bars no longer makes the screen flicker, and a bar option that keeps crashing the bar turns itself off (#261, #267). The clock sits before the status icons by default; Settings > System > Taskbar > Clock before the network icon turns it back (#249).
+- **Video**: HEVC streams with WPP play on the hardware decoder (#259, #266).
+- **Linux apps**: apps opened from the desktop get the current network's name servers (#262).
+- **Desktop**: a new desktop starts with apps at the top left, the clock and date at the top right and the Trash at the bottom right (#195).
+- **Keyboard**: Japanese (OADG109A) layout for physical keyboards (#263), and the laptop's touchpad key turns the touchpad off and on (#260).
+- **Wi-Fi hotspot** works (#268).
+- **Installer**: Encrypt data is back for a fixed size data file and for a data folder on ext4 (#186).
+- **Old apps**: Settings > System > Install old apps, and 32-bit ARM apps such as Eloquence load their libraries (#208).
+- **Surface Go 2**: the Type Cover touchpad on the 09B5 cover (#238). **Dell Latitude 7490**: power limits, Wireless debugging after a restart, Bluetooth during sleep.
+- **Root**: `su` accepts the options libsu passes.
+
 ### 20261209-2232
 
 - **Glass**: the taskbar, the top bar, the app library and the shade are translucent with blur, in your palette's colors. Settings > System > Taskbar > Transparency and blur turns it off (#248, #164).
