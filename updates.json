@@ -7,6 +7,13 @@
       "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261210-2110-microg.tar",
       "size": 2099988480,
       "sha256": "96513bc9dc6a1f3ee3efc5960132a49b46349d13c3d62e57399b81e0ac262e5b"
+    },
+    "gapps": {
+      "version": "20261210-2110",
+      "build": "1796929960",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261210-2110-gapps.tar",
+      "size": 2257121280,
+      "sha256": "63f5da1600590e24b195dc2217fa130fdba32efeddd0a5bdd4975e0e2a9f57fc"
     }
   },
   "patches": [
