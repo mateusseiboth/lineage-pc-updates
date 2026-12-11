@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261211-1508
+
+- **Display**: Settings > Display has Scale (Automatic, 100% to 200%) and Resolution with the modes the monitor offers (#278).
+- **Taskbar**: a size option (Normal, Large, Larger) in Settings > System > Taskbar (#248).
+- **Power**: apps that start or are touched get a short boost, games can ask for one (hint sessions), Balanced on AMD answers faster, Power saving lets the CPU go to its lowest speed, and a Quick Settings tile switches the power mode.
+- **Intel**: video that an app reads itself (Call of Duty Mobile login background) no longer shows as stripes (#281), and Task Manager shows the GPU load.
+- **Windows**: apps no longer open as a blank white window after Settings was closed several times.
+- **Desktop**: the launcher no longer crashes in a loop at boot while the screen is locked; the Files quick viewer works again.
+- **Hard disks**: less disk work at boot (#229).
+- **microG edition**: the eSpeak NG voice speaks (from 20261211-1233).
+
 ### 20261211-1233 (microG edition)
 
 - **Accessibility**: the eSpeak NG voice speaks again. Its native library was missing and its voice data was never unpacked; both are now in place from the first start, also in the live system from the USB drive (Russian included).
