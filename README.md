@@ -35,6 +35,17 @@ same screen.
 
 ## Changelog
 
+### 20261211-0956
+
+- **Screen**: laptops whose built-in panel stayed black after 20261210-1618 start normally again (#276).
+- **NVIDIA**: playing a video no longer restarts the screen on cards with the nouveau driver (#229).
+- **AMD**: no more noise beside the mouse pointer (#279).
+- **Surface Go 2**: sleep no longer fails because of the Type Cover, and the tablet no longer wakes up by itself (#270).
+- **Wi-Fi**: Wi-Fi comes back by itself after the hotspot is turned off (#268).
+- **Root**: Start Shizuku in Root settings starts Shizuku, and the Root manager no longer lists itself under Apps (#268).
+- **Accessibility**: Ctrl+Alt+Z turns on the BackTalk screen reader again in the microG edition; PcViewer is the image editor and the quick viewer in Files again.
+- **Mobile mode**: Googlebook device profiles, and This PC keeps Chrome for desktop.
+
 ### 20261210-0952
 
 - **NVIDIA**: Vulkan on NVK for RTX 20 / GTX 16 and newer, with the GSP firmware those cards need (#257).
