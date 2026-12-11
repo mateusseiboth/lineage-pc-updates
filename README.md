@@ -35,6 +35,10 @@ same screen.
 
 ## Changelog
 
+### 20261211-1233 (microG edition)
+
+- **Accessibility**: the eSpeak NG voice speaks again. Its native library was missing and its voice data was never unpacked; both are now in place from the first start, also in the live system from the USB drive (Russian included).
+
 ### 20261211-0956
 
 - **Screen**: laptops whose built-in panel stayed black after 20261210-1618 start normally again (#276).
