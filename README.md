@@ -35,8 +35,9 @@ same screen.
 
 ## Changelog
 
-### 20261211-1508
+### 20261211-1508 (withdrawn)
 
+- **Withdrawn**: on Radeon RX 5000 graphics the screen restarts in a loop at boot (#282). The next version carries everything below plus the fix.
 - **Display**: Settings > Display has Scale (Automatic, 100% to 200%) and Resolution with the modes the monitor offers (#278).
 - **Taskbar**: a size option (Normal, Large, Larger) in Settings > System > Taskbar (#248).
 - **Power**: apps that start or are touched get a short boost, games can ask for one (hint sessions), Balanced on AMD answers faster, Power saving lets the CPU go to its lowest speed, and a Quick Settings tile switches the power mode.
