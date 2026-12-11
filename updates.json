@@ -1,6 +1,14 @@
 {
   "format": 1,
-  "updates": {},
+  "updates": {
+    "microg": {
+      "version": "20261211-1508",
+      "build": "1797013684",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261211-1508-microg.tar",
+      "size": 2100172800,
+      "sha256": "77de1d485d4de31572677b4e0f4569c2d45daeded76aab4adbf56c4b4240f5cf"
+    }
+  },
   "patches": [
     {
       "name": "play-store-installs",
