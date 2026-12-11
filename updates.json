@@ -1,21 +1,6 @@
 {
   "format": 1,
-  "updates": {
-    "gapps": {
-      "version": "20261210-0952",
-      "build": "1796909448",
-      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261210-0952-gapps.tar",
-      "size": 2235279360,
-      "sha256": "8e246fe09e08efbfe45c03d09ca5457d76ca5f211ecf57286864d1a0fb8a30e3"
-    },
-    "microg": {
-      "version": "20261210-0952",
-      "build": "1796909448",
-      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261210-0952-microg.tar",
-      "size": 2012641280,
-      "sha256": "0793ca94ad2a486ba6734cc0b8cfbbea0925550b37e7d12e512c87be8aa2b78c"
-    }
-  },
+  "updates": {},
   "patches": [
     {
       "name": "play-store-installs",
