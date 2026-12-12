@@ -48,8 +48,6 @@ Everything from the withdrawn 20261211-1508 (below), plus:
 - **Files**: a long press opens the item menu.
 - **Full screen**: an app that hides the system bars also hides the taskbar.
 - **Taskbar**: the Start button no longer touches the screen edge in the Classic layout, and a right click on an empty spot opens Taskbar settings and Task Manager (#285).
-- **Keyboard**: the Japanese 109A layout is listed for an English keyboard too (#287).
-- **MacBook with apple_gmux.igd=1**: sound works and the PC powers off (#277).
 
 ### 20261211-1508 (withdrawn)
 
