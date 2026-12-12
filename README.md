@@ -35,6 +35,22 @@ same screen.
 
 ## Changelog
 
+### 20261211-1911
+
+Everything from the withdrawn 20261211-1508 (below), plus:
+
+- **AMD**: Radeon RX 5000 graphics start again; the screen no longer restarts in a loop at boot (#282). The pointer stays clean on the other AMD GPUs (#279).
+- **Intel**: video that an app reads itself (Call of Duty Mobile login background) no longer shows as stripes (#281).
+- **Screen reader**: Ctrl+Alt+Z works on the lock screen and the login screen from the first use; the login screen has a screen reader button, and a reader turned on there stays on for the person who signs in.
+- **Power**: a PC on the mains no longer shuts down when a worn battery reads 0% (#284).
+- **Sleep**: a wake alarm no longer lights the screen on laptops such as the Dell Latitude 7490 (#286).
+- **Steam Deck**: sound from the speakers and headset, touch follows the rotated screen, and the taskbar fits the screen (#283).
+- **Files**: a long press opens the item menu.
+- **Full screen**: an app that hides the system bars also hides the taskbar.
+- **Taskbar**: the Start button no longer touches the screen edge in the Classic layout, and a right click on an empty spot opens Taskbar settings and Task Manager (#285).
+- **Keyboard**: the Japanese 109A layout is listed for an English keyboard too (#287).
+- **MacBook with apple_gmux.igd=1**: sound works and the PC powers off (#277).
+
 ### 20261211-1508 (withdrawn)
 
 - **Withdrawn**: on Radeon RX 5000 graphics the screen restarts in a loop at boot (#282). The next version carries everything below plus the fix.
