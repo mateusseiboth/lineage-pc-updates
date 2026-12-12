@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20261212-1256
+
+- **Login screen**: a new design with a PIN or a pattern on the panel, the lock screen wallpaper and an optional shuffled PIN pad. The screen reader on the login screen uses Backtalk.
+- **Keyboard**: the Japanese 109A layout is listed for an English keyboard too (#287).
+- **MacBook with apple_gmux.igd=1**: sound works and the PC powers off (#277).
+- **Display**: a monitor that lists its own resolutions offers only those in Display size; scaled sizes stay for single-mode panels (#278). Random black flashes on some GPUs are gone (#296). New option to use only the external monitor (#283).
+- **Rotation**: only the PC's own screen follows the rotation sensor, not an external monitor (#273).
+- **Wi-Fi in live mode**: Intel cards such as the Dual Band Wireless-AC 7265 work from the USB stick again (#290).
+- **ASUS T100TA dock**: the keyboard and touchpad of the dock work, and the SDIO Wi-Fi comes up at boot (#288).
+- **Mobile Demand Flex10A**: Wi-Fi and Bluetooth work (#294).
+- **Mobile data**: an LTE modem gets its IP address and reconnects after a drop (#238).
+- **Root Manager**: an uninstalled app no longer stays in the list (#295).
+- **Terminal**: TalkBack and Backtalk read the screen, what you type and the new output (#292).
+
 ### 20261211-1911
 
 Everything from the withdrawn 20261211-1508 (below), plus:
