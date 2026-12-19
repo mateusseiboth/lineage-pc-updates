@@ -35,9 +35,49 @@ same screen.
 
 ## Changelog
 
+### 20261219-0922
+
+- **Install ISO**: lineage-pc-combined-20261219-0922.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Installer**: a switch adds the Google apps to a new install, and the live session takes the Google apps add-on zip from a lineage-pc-addons folder on the stick.
+- **Firmware**: NVIDIA RTX 40 GPUs (AD103 to AD107) and more Turing, Ampere and Blackwell GPUs get their GSP firmware, and Intel Meteor Lake and Lunar Lake sound gets its topologies (#424).
+- **Cameras**: first build of the libcamera camera service for the Intel IPU6 cameras of the Surface Pro 9 and the IPU3 cameras of the Surface Go (#130, #426).
+- **Video**:
+  - AV1 videos such as YouTube Shorts play without corruption on AMD (#441).
+  - Animated album covers and HEVC videos show no blocks after a seek or a loop on Intel (#357).
+  - Older Intel GPUs use the maintained i965 video driver 2.4.6.
+- **Sleep and power**:
+  - The Asus T100HAN no longer freezes at random (#422).
+  - The HP 245 G8 no longer freezes on battery (#410).
+  - On an HP, the hourly alarm and the charger no longer turn the screen on during sleep, and an interrupted sleep no longer does either.
+  - The Steam Deck LCD power button counts one press as one (#434).
+  - The lowest screen brightness keeps the screen visible, also on PCs that were left black.
+- **Keys**: a laptop's airplane mode, Wi-Fi and Bluetooth keys work without leaving the radio blocked, and an HP's brightness and microphone mute keys work.
+- **Bluetooth**: Bluetooth comes back by itself after sleep on USB controllers that reset, without crash reports, and stays on after sleep on an HP.
+- **Sound**:
+  - Steam Deck speakers play in stereo, its internal microphone records, and a headset records from its own microphone.
+  - The Dell Chromebook 11 3189 speaker goes off with headphones in and uses the Chromebook's equalizer.
+- **Bar**:
+  - The taskbar's auto hide hides again after the pointer leaves it (#313).
+  - In Dock mode, a right click beside the dock opens no menu (#313).
+  - The keyboard switcher sits among the bar's buttons instead of over the apps.
+  - Changing the bar layout with a PIN no longer leaves the lock screen with Click to unlock.
+  - The calendar's year list is readable with Transparency and blur (#440).
+- **Windows**: with a window kept on top, the window clicked gets the focus and the text cursor, and the desktop no longer goes behind the home screen (#351).
+- **Apps**: the system apps stay below the top bar when maximized in the two bars layout.
+- **Linux apps**:
+  - Two finger scrolling works in Linux apps (#438).
+  - Arch containers with an old keyring install sound and graphics, and a failed install says why.
+  - The Terminal has a drop down terminal on F12 and Shift with the arrows to switch tabs (thanks postadelmaga).
+- **Key mapper**: mouse clicks as touch work in Unreal Engine games such as Minecraft Dungeons (#290).
+- **Accessibility**:
+  - A startup sound plays when the PC is ready, on by default when someone uses a screen reader (Accessibility > Audio > Startup sound).
+  - The login screen works with a screen reader and the keyboard alone, including patterns on a 3x3 grid.
+- **Diagnostics**: the logs include the Linux containers' install logs and the network routes.
+- **Translations**: more Simplified Chinese (thanks zeroxsama).
+
 ### 20261218-1727
 
-- **Install ISO**: lineage-pc-combined-20261218-1727.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates
+- **Install ISO**: lineage-pc-combined-20261218-1727.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
 - **Security**: Android security patch level 2026-12-01, with the December fixes from LineageOS.
 - **Lid**: closing the lid with a monitor connected moves the desktop to the monitor again, and PCs without a lid (desktops) keep every screen on (#279).
 - **CPU**: Intel and AMD processors get their microcode updates at boot (#422).
