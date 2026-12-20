@@ -35,6 +35,34 @@ same screen.
 
 ## Changelog
 
+### 20261220-1618
+
+- **Install ISO**: lineage-pc-combined-20261220-1618.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Root**: a new boot entry, LineageOS (KernelSU), in each install's more options, starts the system with KernelSU. On that start, Settings hides its own Root access.
+- **Linux apps**:
+  - Screen sharing works in Linux apps. OBS can add Screen Capture (PipeWire), and Chromium and other browsers can share the screen in calls. Android asks first, and a notification with Stop shows while the screen is shared. New containers get xdg-desktop-portal for it.
+  - A Linux app opens one window on the first click after boot.
+  - New containers get vainfo with the VA-API drivers, and openSUSE gets the right i965 driver name.
+- **Apps**: LineageOS's Recorder is part of the system.
+- **Setup**: the dark theme chosen during setup stays after it.
+- **Screen recording**: opening the recordings folder after a recording no longer crashes the system UI.
+- **Displays**: a new monitor is placed to the right of the others, not above them.
+- **Windows**: with a window kept on top, switching tabs in Chrome works, and gestures are only blocked over that window (#351).
+- **Touchpad**: pinch zooms again in the PDF viewer and Photos (#351, #410).
+- **Toasts**: a message at the bottom of the screen shows above the dock.
+- **Google apps**: Family Link can supervise a child account (#445).
+- **ARM apps**: in mobile mode, chosen apps can see an ARM processor, set in Device for Play Store (#455).
+- **Bluetooth**:
+  - USB adapters such as the Barrot dongle keep working after Bluetooth is turned off and on (#459).
+  - Bluetooth starts on controllers that refuse the newer LE buffer size command (#464).
+- **Sound**: ES8336 sound cards such as on the Bmax come up on every boot with their real name and the right levels (#458).
+- **Modem**: the Surface Go's LTE modem gets the Surface Go 2's fix (#460).
+- **Storage and sensors**: installs on UFS storage start, and Chromebooks with an Intel sensor hub get its ChromeOS EC driver.
+- **Sleep**: a Realtek card reader no longer stops suspend, and a normal restart after a finished wake is no longer reported as a hang.
+- **Cameras**: the Surface Go's IPU3 camera no longer refocuses all the time.
+- **Graphics**: NVIDIA's open Vulkan driver (NVK) handles Android graphics buffers (#424).
+- Also has everything in 20261220-1157.
+
 ### 20261220-1157
 
 - **Install ISO**: lineage-pc-combined-20261220-1157.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
