@@ -35,6 +35,13 @@ same screen.
 
 ## Changelog
 
+### 20261220-1157
+
+- **Install ISO**: lineage-pc-combined-20261220-1157.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Graphics**: desktops with the monitor on the Intel graphics and an NVIDIA card next to it show the picture again. Since 20261219-0922 they started with a black screen on RTX 20, 30 and 40 cards (#290).
+- **ARM games**: Unity games that run through the ARM translation, such as Free Fire, start again. Since 20261217-1600 they could not read the list of CPUs and stopped while loading (#452, #449).
+- Everything else is the same as 20261220-0805.
+
 ### 20261220-0805
 
 - **Install ISO**: lineage-pc-combined-20261220-0805.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
