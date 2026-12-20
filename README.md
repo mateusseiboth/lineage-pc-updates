@@ -35,6 +35,12 @@ same screen.
 
 ## Changelog
 
+### 20261220-0805
+
+- **Install ISO**: lineage-pc-combined-20261220-0805.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Mouse**: clicks inside app windows and on the login screen work again. In 20261219-0922 they did nothing in the live session and on PCs that start without a lock screen, while the taskbar still worked (#453, #410).
+- Everything else is the same as 20261219-0922.
+
 ### 20261219-0922
 
 - **Install ISO**: lineage-pc-combined-20261219-0922.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
