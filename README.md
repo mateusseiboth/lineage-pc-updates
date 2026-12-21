@@ -35,6 +35,31 @@ same screen.
 
 ## Changelog
 
+### 20261221-1630
+
+- **Install ISO**: lineage-pc-combined-20261221-1630.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Security**: the single bar is no longer visible or clickable on the lock screen, and its notification, quick settings and clipboard shortcuts do nothing there.
+- **Root**: KernelSU is on by default. Settings > System > KernelSU turns it off from the next restart, and the boot menu has an entry without KernelSU.
+- **Startup menu**: on a tablet without its keyboard, Settings can restart the computer into another system of the boot menu (#421).
+- **Taskbar**:
+  - Each display keeps its own auto hide, size and pinned apps limit, chosen in Settings > Taskbar, and an external display's taskbar shows the windows open on it (#486).
+  - The status half of the single bar follows its own display's taskbar (#486).
+  - An app that hides its bars as it opens keeps its window and header (#486).
+  - Closing the keyboard quick switch twice no longer crashes the taskbar (#425).
+- **Keyboard**:
+  - The Google apps add-on brings Gboard in place of the AOSP keyboard, and Gboard keeps its own name on systems that had the AOSP keyboard (#468).
+  - Ctrl and Alt shortcuts work in the Terminal and in Linux windows with any layout, Russian included, and the first Linux app no longer hides under the action bar (#468).
+- **Storage**: a memory card or USB drive that needs a long check no longer holds the screen black after unlock. It is checked in the background, and one whose check times out mounts read-only (#471).
+- **Sound**: the Steam Deck's 3.5 mm jack plays sound (#434).
+- **Lid**: closing the lid pauses the media playing before the laptop sleeps (#489).
+- **Fans**: ThinkPad fan modes apply (#489).
+- **Cameras**: IPU3 photos take the black level from the sensor (#483, #466).
+- **Dell Latitude 7410 Chromebook Enterprise**: auto-rotate and the other sensors work, with their firmware downloaded on first boot, and the keyboard backlight works (#448).
+- **Samsung Chromebook 3**: the system clock no longer goes back, which crashed the system now and then (#425).
+- **Logs**: the log zip carries ANR traces and crash dumps.
+- **ARM apps**: the translation runs without the accurate SIGSEGV mode, which made it slower.
+- Also has everything in 20261221-0838.
+
 ### 20261221-0838
 
 - **Install ISO**: lineage-pc-combined-20261221-0838.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
