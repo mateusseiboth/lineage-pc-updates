@@ -35,9 +35,38 @@ same screen.
 
 ## Changelog
 
+### 20261221-0838
+
+- **Install ISO**: lineage-pc-combined-20261221-0838.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Dock**: the keyboard no longer leaves a black band under it in dock mode, and the app list of the floating menu ends in its rounded corners (#444).
+- **Taskbar**:
+  - Quick settings and notification panels keep a small gap from the bar (#475).
+  - With the single bar at the bottom, notification pop-ups show at the bottom too. A switch in Settings > Taskbar turns it off (#478).
+  - Files dragged from another window onto the desktop keep the desktop's drag mode (#474).
+- **Lock screen**:
+  - Locking with the screen on covers the app at once (#478).
+  - After an unlock, a second display no longer stays asleep, and a system UI that restarts unlocked no longer leaves the lock state behind (#469).
+  - Google's TalkBack works on the login screen, with its tutorial.
+- **Linux apps**:
+  - Global shortcuts, remote desktop and background portals for Linux apps. A Linux app's global shortcut shows in Settings > Keyboard shortcuts but cannot be changed there (#480).
+  - Containers run their XDG autostart entries when the session starts.
+  - Files dragged from Android drop into Chromium and Electron windows (#476).
+  - Linux windows open inside the work area, and Print Screen takes the screenshot over a Linux window.
+- **ARM apps**: the ARM translation is updated to 37.2 with fixes for apps such as WordCraft (#467). The HP Googlebook 14 and Dell XPS profiles are removed from Device for Play Store, because they made Google services crash (#450).
+- **Video**: hardware video decoding works on Intel Haswell graphics with the i965 driver. Video decoder errors now reach the logs (#450).
+- **Rotation**: auto-rotate works on the Legion Go and on AMD sensor hubs, sensors read through the IIO buffer, and each mode keeps its own auto-rotate setting (#477).
+- **Cameras**:
+  - IPU3 photos no longer have a green band (#460).
+  - The Surface camera's buffers get the right layout on Intel graphics (#466).
+  - The GC5024 camera of the Huawei MateBook HZ-W19 works (#483).
+- **Sleep**: the Surface Pro 6's touch screen no longer stops sleep (#466).
+- **Sound**: the RT5650 of the Dell Chromebook 11 3189 no longer buzzes after its card binds again (#395), and front microphones without presence detection can be selected.
+- **Games**: vm.max_map_count is raised to 1048576 (#465).
+- Also has everything in 20261220-1618.
+
 ### 20261220-1618
 
-- **Install ISO**: lineage-pc-combined-20261220-1618.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Install ISO**: lineage-pc-combined-20261221-0838.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
 - **Root**: a new boot entry, LineageOS (KernelSU), in each install's more options, starts the system with KernelSU. On that start, Settings hides its own Root access.
 - **Linux apps**:
   - Screen sharing works in Linux apps. OBS can add Screen Capture (PipeWire), and Chromium and other browsers can share the screen in calls. Android asks first, and a notification with Stop shows while the screen is shared. New containers get xdg-desktop-portal for it.
