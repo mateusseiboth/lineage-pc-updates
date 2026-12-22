@@ -35,6 +35,13 @@ same screen.
 
 ## Changelog
 
+### 20261222-0749
+
+- **Install ISO**: lineage-pc-combined-20261222-0749.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Emergency fix**: 20261221-1630 did not start on Intel CPUs from the 11th generation on, also from the previous system entry, because KernelSU loaded on every start (#494). KernelSU is off by default again. Turn it on in Settings > System > KernelSU, or start the boot menu's KernelSU entry.
+- **If 20261221-1630 does not start**: in the boot menu, select LineageOS, press e, add pc.ksu=0 at the end of the line that starts with linux, and press Ctrl+X or F10. Then update from System updates.
+- Also has everything in 20261221-1630.
+
 ### 20261221-1630
 
 - **Install ISO**: lineage-pc-combined-20261221-1630.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
