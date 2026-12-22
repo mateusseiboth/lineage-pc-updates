@@ -35,6 +35,24 @@ same screen.
 
 ## Changelog
 
+### 20261222-0922
+
+- **Install ISO**: lineage-pc-combined-20261222-0922.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Root**: KernelSU is on by default again, with a module that loads on Intel CPUs from the 11th generation on (#494). If you turned it off in Settings > System > KernelSU, it stays off.
+- **Games**: the new Games app is a hub for your controller with your Android and Linux games. Its instant replay keeps the last moments of play and saves them with Win+Alt+R. The controller's Home button opens Games.
+- **Displays**:
+  - Settings > Display > Variable refresh rate, on screens that support it (#351).
+  - Each monitor keeps its own taskbar settings, so changing the built-in screen's no longer changes a monitor (#486).
+  - On a monitor, maximized windows no longer go under the taskbar (#486).
+  - The keyboard keeps its state when you type on another monitor: a Chinese keyboard switched to English stays in English (#486).
+- **Touchpad**: a three-finger swipe sideways goes back over an app and switches desks from the desktop. With no desk in that direction it goes back (#502).
+- **Cameras**: USB webcams that only have widescreen sizes work in the Camera app, as on the Dell Latitude 3380 (#502).
+- **Sound**: the Steam Deck switches to the speakers or headphones while something plays (#434).
+- **Dell Latitude 7410 Chromebook Enterprise**: the sensors start more reliably (#448).
+- **Installer**: only the USB stick the live system started from is marked as the live drive. Internal drives can be selected again.
+- **Logs**: the AV1 decoder logs the blocks the GPU could not decode (#472), and the Surface Pro 6 camera logs its white balance (#466).
+- Also has everything in 20261222-0749.
+
 ### 20261222-0749
 
 - **Install ISO**: lineage-pc-combined-20261222-0749.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
