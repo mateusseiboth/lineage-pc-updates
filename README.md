@@ -35,6 +35,25 @@ same screen.
 
 ## Changelog
 
+### 20261222-1705
+
+- **Games**: the Games app opens again.
+- **Windows and monitors**: windows no longer flicker while dragged to another monitor (#469). The mouse pointer comes back after a full screen video (#505).
+- **Keyboard**: the keyboard backlight turns on while you type, on every keyboard whose light the system controls, MacBooks included (#448). The IdeaPad 5's light keeps the level set with Fn+Space (#512). The Dell Latitude 7410's brightness keys work (#448).
+- **Touchpad and lock screen**: the lock screen stays on while the touchpad moves, and a key pressed on it no longer turns the screen off (#500).
+- **Display**: Settings > Display has separate screen timeouts on battery and when plugged in (#511).
+- **Device for Play Store**: each field of the chosen device (brand, model and others) can be changed, with a button to restore it (#511).
+- **Network**: system apps show in the network page, a speed limit can apply to the whole PC, and per-app limits and domain blocks work for every user (#508).
+- **Bluetooth**: headphones that reconnect on their own after sleep stay connected (#500).
+- **Sound**: Intel PCs with HD Audio keep their speakers when the audio card starts without them (#506). The ES8336 speakers play again when a track restarts quickly (#458).
+- **Controllers and games**: a Switch Pro Controller over Bluetooth no longer delays sleep, and the gyroscope of 2-in-1s is read more smoothly (#479). Key Mapper works on external monitors and can map the mouse wheel up and down (#507).
+- **Browsers**: browsers built only for ARM, such as Titanium and Edge, open (#505).
+- **Video**: hardware video on older Intel graphics (Ivy Bridge and earlier) no longer turns green (#439).
+- **Cameras**: the Dell Latitude 5175's cameras are supported (#510).
+- **Files**: set an image as the wallpaper from its menu. Opening a file with a Linux app works with a network share mounted, and each Linux app shows once in Open with.
+- **Logs**: more details for the AV1 decoder (#472), nouveau GPU hangs (#340) and module loading hangs (#435).
+- Also has everything in 20261222-0922.
+
 ### 20261222-0922
 
 - **Install ISO**: lineage-pc-combined-20261222-0922.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
