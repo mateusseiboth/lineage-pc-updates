@@ -35,6 +35,23 @@ same screen.
 
 ## Changelog
 
+### 20261223-0927
+
+- **Install ISO**: lineage-pc-combined-20261223-0927.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Startup**: PCs whose processor runs without Intel's hardware frequency control (HWP off in the firmware), such as an i5-14600KF, no longer restart in a loop during startup (#533). If yours does not start, update from the install USB, or turn HWP on in the firmware once to update.
+- **Storage**: files in internal storage open and save faster. Android apps see a file right after a Linux app changes it, and Files has a reload button (#486).
+- **Google apps add-on**: removing it brings microG back with its own data, and the "device not certified" notice goes away.
+- **ARM apps**: ARM games that start other programs, such as Where Winds Meet, no longer close (#526). Browsers built only for ARM, such as Titanium and Edge, no longer freeze; they still do not open, a fix is being tested (#505, #520).
+- **Video**: a fix for AV1 videos that showed an earlier picture (#472); the AV1 check kit now runs without a patch. The hardware video service uses the standard name apps look for (#525).
+- **Touchpad**: a three finger swipe goes back in apps; on the desktop it switches desks (#502). An I2C touchpad that stops answering after sleep works again (#524).
+- **Display**: older AMD cards (RX 400 and 500, and earlier) show the mouse pointer whole (#504). Displays on drivers without atomic modesetting show the picture (#519).
+- **Cameras**: the Dell Latitude 5290 2-in-1's cameras are supported (#517). Built-in webcams are found in Aperture (#520). IPU3 cameras keep their colors in dim light (#466).
+- **Bluetooth**: the HP 250 G4's Broadcom BCM43142 works (#516).
+- **Fans**: fan curves no longer ask for a speed below the fan's slowest (#486).
+- **Install USB**: the partitions of a stick written with the ISO no longer show up as storage (#435), and startup no longer stalls on some PCs while loading modules (#435).
+- **Diagnostics**: Google certification reads the device ID reliably.
+- Also has everything in 20261222-1705.
+
 ### 20261222-1705
 
 - **Games**: the Games app opens again.
