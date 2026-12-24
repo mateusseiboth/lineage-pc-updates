@@ -35,6 +35,12 @@ same screen.
 
 ## Changelog
 
+### 20261224-0800
+
+- **Install ISO**: lineage-pc-combined-20261224-0800.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso.
+- **Video on older Intel graphics**: hardware video plays again on Sandy Bridge, Ivy Bridge and Haswell (i965). Since 20261222-1705 the video service closed on the first frame, so videos did not play in browsers and streaming apps (Amazon error 7301, Disney+ error 83) (#439).
+- Also has everything in 20261223-0927.
+
 ### 20261223-0927
 
 - **Install ISO**: lineage-pc-combined-20261223-0927.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
