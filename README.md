@@ -35,6 +35,22 @@ same screen.
 
 ## Changelog
 
+### 20261224-2034
+
+- **Install ISO**: lineage-pc-combined-20261224-2034.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Live session**: a welcome tour opens on its own, and the desktop has Install LineageOS next to the default apps (Store, Browser, Files, Settings, Gallery, Calendar), which a new desktop now keeps.
+- **Setup**: the Google apps page explains Google's device certification and the IDs to register.
+- **Factory reset**: Erase all data works on every install type, a finished wipe is never redone, and data.img gives back all its old space on FAT, exFAT and NTFS (#531).
+- **Tablet mode**: the taskbar comes back after switching from tablet to desktop with an app open (#557), and the session no longer locks itself after a restart in tablet mode (#531).
+- **Two screens**: a mouse drag that ends on the other screen no longer leaves the first one stuck, and an app moved to another screen opens there (#469).
+- **Graphics**: the OpenGL ES version comes from the GPU at boot, so apps that need GLES 3.1 or 3.2 see it (#454); nouveau no longer shows broken windows in some layouts (#533).
+- **Touchpad**: a scroll speed setting separate from the cursor speed; three finger Back works over more windows (#502); a keyboard with a touchpad on another interface stays awake on battery (#486).
+- **Audio**: a Chromebook's headset jack plays on its own output, and DA7219 boards get their paths.
+- **Camera**: webcams without 640x480 work in apps that ask for it (#548).
+- **Wi-Fi**: Broadcom wl reports the link's receive rate (#532).
+- **Video**: no list of apps kept off the hardware decoders; on Intel an app's buffer gets its frame through the video processor (#125).
+- Also has everything in 20261224-0800.
+
 ### 20261224-0800
 
 - **Install ISO**: lineage-pc-combined-20261224-0800.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso.
