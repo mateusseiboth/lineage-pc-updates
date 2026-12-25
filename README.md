@@ -41,7 +41,7 @@ same screen.
 - **Live session**: a welcome tour opens on its own, and the desktop has Install LineageOS next to the default apps (Store, Browser, Files, Settings, Gallery, Calendar), which a new desktop now keeps.
 - **Setup**: the Google apps page explains Google's device certification and the IDs to register.
 - **Factory reset**: Erase all data works on every install type, a finished wipe is never redone, and data.img gives back all its old space on FAT, exFAT and NTFS (#531).
-- **Tablet mode**: the taskbar comes back after switching from tablet to desktop with an app open (#557), and the session no longer locks itself after a restart in tablet mode (#531).
+- **Tablet mode**: the taskbar comes back after switching from tablet to desktop with an app open (#557), and a computer started in tablet mode gets the right bar and stays unlocked after login (#531).
 - **Two screens**: a mouse drag that ends on the other screen no longer leaves the first one stuck, and an app moved to another screen opens there (#469).
 - **Graphics**: the OpenGL ES version comes from the GPU at boot, so apps that need GLES 3.1 or 3.2 see it (#454); nouveau no longer shows broken windows in some layouts (#533).
 - **Touchpad**: a scroll speed setting separate from the cursor speed; three finger Back works over more windows (#502); a keyboard with a touchpad on another interface stays awake on battery (#486).
