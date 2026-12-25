@@ -42,12 +42,12 @@
       "title": {
         "en": "Chrome for desktop",
         "pt": "Chrome para desktop",
-        "zh": "桌面版 Chrome"
+        "zh": "\u684c\u9762\u7248 Chrome"
       },
       "description": {
         "en": "Google Chrome for desktop, from the Googlebook. It updates from the Aurora Store.",
         "pt": "Google Chrome para desktop, do Googlebook. Atualiza pela Aurora Store.",
-        "zh": "来自 Googlebook 的桌面版 Google Chrome，通过 Aurora Store 更新。"
+        "zh": "\u6765\u81ea Googlebook \u7684\u684c\u9762\u7248 Google Chrome\uff0c\u901a\u8fc7 Aurora Store \u66f4\u65b0\u3002"
       },
       "version": "150.0.7871.181",
       "url": "https://download.capivapp.com.br/addon/chrome-150.0.7871.181.zip",
@@ -64,8 +64,8 @@
       "title": "Google apps",
       "description": {
         "en": "Google Play services, the Play Store, Chrome and the other Google apps of the Google apps edition. Replaces microG and includes the Chrome add-on. Restart to finish.",
-        "pt": "Serviços do Google Play, a Play Store, o Chrome e os outros apps do Google da edição com os apps do Google. Substitui o microG e inclui o add-on do Chrome. Reinicie para concluir.",
-        "zh": "Google 应用版包含的 Google Play 服务、Play 商店、Chrome 及其他 Google 应用。将替换 microG 并包含 Chrome 附加组件。重启后完成安装。"
+        "pt": "Servi\u00e7os do Google Play, a Play Store, o Chrome e os outros apps do Google da edi\u00e7\u00e3o com os apps do Google. Substitui o microG e inclui o add-on do Chrome. Reinicie para concluir.",
+        "zh": "Google \u5e94\u7528\u7248\u5305\u542b\u7684 Google Play \u670d\u52a1\u3001Play \u5546\u5e97\u3001Chrome \u53ca\u5176\u4ed6 Google \u5e94\u7528\u3002\u5c06\u66ff\u6362 microG \u5e76\u5305\u542b Chrome \u9644\u52a0\u7ec4\u4ef6\u3002\u91cd\u542f\u540e\u5b8c\u6210\u5b89\u88c5\u3002"
       },
       "version": "20261224-2034",
       "url": "https://download.capivapp.com.br/addon/google-apps-20261224-2034-1798172950.zip",
@@ -80,11 +80,11 @@
     }
   ],
   "system": {
-    "version": "20261224-0800",
-    "build": "1798113753",
-    "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261224-0800-microg.tar",
-    "size": 2166005760,
-    "sha256": "42c11c1f38ec7fef6d5ed848d2d2f6f381ef2f179f243c5f940514b458c4f200",
+    "version": "20261224-2034",
+    "build": "1798172950",
+    "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261224-2034-microg.tar",
+    "size": 2166138880,
+    "sha256": "a2d9368df61c99c074649ea7eedf3fd8ba3e65f156787aba22d339b6aff015a7",
     "flavor": "microg",
     "requires": {
       "gapps": "google-apps"
