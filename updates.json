@@ -42,12 +42,12 @@
       "title": {
         "en": "Chrome for desktop",
         "pt": "Chrome para desktop",
-        "zh": "桌面版 Chrome"
+        "zh": "\u684c\u9762\u7248 Chrome"
       },
       "description": {
         "en": "Google Chrome for desktop, from the Googlebook. It updates from the Aurora Store.",
         "pt": "Google Chrome para desktop, do Googlebook. Atualiza pela Aurora Store.",
-        "zh": "来自 Googlebook 的桌面版 Google Chrome，通过 Aurora Store 更新。"
+        "zh": "\u6765\u81ea Googlebook \u7684\u684c\u9762\u7248 Google Chrome\uff0c\u901a\u8fc7 Aurora Store \u66f4\u65b0\u3002"
       },
       "version": "150.0.7871.181",
       "url": "https://download.capivapp.com.br/addon/chrome-150.0.7871.181.zip",
@@ -64,8 +64,8 @@
       "title": "Google apps",
       "description": {
         "en": "Google Play services, the Play Store, Chrome, the Android System WebView and the other Google apps of the Google apps edition. Replaces microG and includes the Chrome and WebView add-ons. Restart to finish.",
-        "pt": "Serviços do Google Play, a Play Store, o Chrome, o WebView do sistema Android e os outros apps do Google da edição com os apps do Google. Substitui o microG e inclui os add-ons do Chrome e do WebView. Reinicie para concluir.",
-        "zh": "Google 应用版包含的 Google Play 服务、Play 商店、Chrome、Android System WebView 及其他 Google 应用。将替换 microG 并包含 Chrome 和 WebView 附加组件。重启后完成安装。"
+        "pt": "Servi\u00e7os do Google Play, a Play Store, o Chrome, o WebView do sistema Android e os outros apps do Google da edi\u00e7\u00e3o com os apps do Google. Substitui o microG e inclui os add-ons do Chrome e do WebView. Reinicie para concluir.",
+        "zh": "Google \u5e94\u7528\u7248\u5305\u542b\u7684 Google Play \u670d\u52a1\u3001Play \u5546\u5e97\u3001Chrome\u3001Android System WebView \u53ca\u5176\u4ed6 Google \u5e94\u7528\u3002\u5c06\u66ff\u6362 microG \u5e76\u5305\u542b Chrome \u548c WebView \u9644\u52a0\u7ec4\u4ef6\u3002\u91cd\u542f\u540e\u5b8c\u6210\u5b89\u88c5\u3002"
       },
       "version": "20261225-1604",
       "url": "https://download.capivapp.com.br/addon/google-apps-20261225-1604-1798243269.zip",
@@ -83,8 +83,8 @@
       "title": "Android System WebView",
       "description": {
         "en": "Google's Android System WebView, from the Googlebook, shows web pages inside apps. It updates from the Aurora Store. Restart to finish.",
-        "pt": "O WebView do sistema Android do Google, do Googlebook, mostra páginas da web dentro dos apps. Atualiza pela Aurora Store. Reinicie para concluir.",
-        "zh": "来自 Googlebook 的 Google Android System WebView，用于在应用内显示网页。通过 Aurora Store 更新。重启后完成安装。"
+        "pt": "O WebView do sistema Android do Google, do Googlebook, mostra p\u00e1ginas da web dentro dos apps. Atualiza pela Aurora Store. Reinicie para concluir.",
+        "zh": "\u6765\u81ea Googlebook \u7684 Google Android System WebView\uff0c\u7528\u4e8e\u5728\u5e94\u7528\u5185\u663e\u793a\u7f51\u9875\u3002\u901a\u8fc7 Aurora Store \u66f4\u65b0\u3002\u91cd\u542f\u540e\u5b8c\u6210\u5b89\u88c5\u3002"
       },
       "version": "149.0.7827.5",
       "url": "https://download.capivapp.com.br/addon/webview-149.0.7827.5.zip",
@@ -98,11 +98,11 @@
     }
   ],
   "system": {
-    "version": "20261224-2034",
-    "build": "1798172950",
-    "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261224-2034-microg.tar",
-    "size": 2166138880,
-    "sha256": "a2d9368df61c99c074649ea7eedf3fd8ba3e65f156787aba22d339b6aff015a7",
+    "version": "20261225-1604",
+    "build": "1798243269",
+    "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261225-1604-microg.tar",
+    "size": 2166261760,
+    "sha256": "0017d7a72227ce6d091fe17aec0385528473fc1c71f5392cda8d5a42fec49e0c",
     "flavor": "microg",
     "requires": {
       "gapps": "google-apps"
