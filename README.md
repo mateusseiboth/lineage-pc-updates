@@ -53,6 +53,13 @@ same screen.
 - **Hardware**: the Surface Laptop 7 shows its battery and charger (#576). Installing on a disk behind a loop device works (#435).
 - **Files**: network shares reconnect at sign-in without crashing (#559).
 - **Diagnostics**: the logs carry the sound card's interrupts (#564).
+- **Chromebook audio**: the built-in microphone records at a normal level on Gemini Lake Chromebooks such as the Lenovo 500e Gen 2 (#514). Headphones and the headset microphone play on CS42L42 Chromebooks such as the Dell 3110 (#568). Speakers on a second sound card play, with their amplifier levels set (#578).
+- **Surface**: the Surface Laptop 7 sound card starts when the firmware lists the same speaker twice (#562). The Surface Pro 3 wakes with one press of the power button (#570).
+- **Bluetooth**: a stale reply from the adapter no longer turns Bluetooth off and on in a loop (#556).
+- **Cameras**: the simple camera pipeline picks a working buffer count, so cameras such as the Surface Go 4's get past the stream setup (#558).
+- **Sensors**: the Lenovo Miix 510 rotates the right way without a setprop (#566).
+- **Graphics**: Cherry Trail and Braswell tablets with only a built-in screen, such as the Mi Pad 2, start with the GPU (#579). NVIDIA GT21x cards get their copy engine back, so the "failed to create ce channel" error is gone (#588).
+- **Apps**: apps no longer close when started in Device for Play Store with the PC's own runtime flags, such as Brave (#563).
 - Also has everything in 20261224-2034.
 
 ### 20261224-2034
