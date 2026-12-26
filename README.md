@@ -35,6 +35,28 @@ same screen.
 
 ## Changelog
 
+### 20261226-1213
+
+- **Install ISO**: lineage-pc-combined-20261226-1213.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Tablet UI**: an opt-in touch-first tablet interface, off by default (Settings > System). Thanks to elminpl.
+- **Top bar**: with "Go straight to the user", the bar no longer starts with the sign in screen's layout, which squeezed the clock and the date (#531). In right-to-left languages the single bar's status area sits at the correct end (#588). The single bar's panels open above the bar in gesture navigation (#606).
+- **Windows**: an app maximized in a desk window is told it is in full screen, so players and games show their full screen layout (#600). The app header buttons stay readable on their own bar (#417). F11 in a desk window first takes the system full screen (#573).
+- **Taskbar**: pinned apps keep their place and are no longer lost at start (#596). Send to desktop is not offered for an app that is already on the desktop (#486).
+- **Assistant**: Win+Space opens the assistant you chose, or asks which one to use when none is set (#587).
+- **Sleep**: a PC put to sleep wakes only for alarm clocks, not for every app alarm (#593).
+- **Installer**: the installer can shrink a Windows partition to make room for LineageOS, and Disks can shrink and grow NTFS partitions (#574). The installer picks a working boot partition, the firmware's own first (#630). A live boot uses the USB stick before a copy of the ISO on the disk, including Ventoy sticks (#597). A stick that answers "medium not present" is woken up, and when no install folder is found the screen lists the disks it saw (#574).
+- **Display**: variable refresh rate turns on after the screen mode is set, so it no longer stays off (#486). The display port no longer depends on the card number (#576).
+- **Graphics**: Ivy Bridge runs OpenGL ES 3.1 (#454). Vulkan on AMD imports video frames with the right layout (#472, #550). NVK on NVIDIA starts apps that create their swapchain late (#627). ANGLE no longer fails on apps that use an out-of-range texture unit (#561).
+- **Audio**: Stoney Ridge Chromebooks get their sound card (#604). A sound card that is already there no longer waits 40 seconds at start (#552). AMD ES8336 sound comes back after the card is rebound (#632). The output limiter logs what it did (#603). The Surface Laptop 7 gets its amplifier and microphone switches (#562, #628).
+- **Cameras**: the Surface Laptop 7 front camera takes its 12 MHz clock (#629). IPU3 cameras start their white balance from the last estimate (#466).
+- **Power**: Balanced mode on battery saves power on CPUs that are not hybrid (#466). ASUS hotkeys work again after resume (#552).
+- **Touchpads**: force touchpads on Surface devices click when pressed (#576).
+- **Input**: Laptops without a keyboard backlight no longer fill the log with failed backlight writes on key presses (#633). The key mapper maps mouse buttons and the wheel outside aim mode, adds up fast aim moves, and its editor panel can be moved and folded (#606). A system window over a game keeps the key mapper's hidden mode (#606).
+- **Linux apps**: Flatpak can refresh and install in its system installation (#626). Debian and Ubuntu containers get the GL libraries, and Android's files in your home can be changed and read (#595).
+- **ARM apps**: apps that use seccomp under ARM translation and apps that switch their JNI table no longer crash (#601).
+- **Diagnostics**: Ctrl+Alt+Shift+L writes the zip to the drive before the double beep (#540). The logs carry the wallpaper and overlay dumps (#554) and the sound firmware's NHLT table (#597). The microphone test stops when the microphone gives no sound (#628).
+- Also has everything in 20261225-1604.
+
 ### 20261225-1604
 
 - **Install ISO**: lineage-pc-combined-20261225-1604.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
