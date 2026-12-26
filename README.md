@@ -35,6 +35,26 @@ same screen.
 
 ## Changelog
 
+### 20261225-1604
+
+- **Install ISO**: lineage-pc-combined-20261225-1604.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Desktop by default**: the computer always starts in desktop mode. Tablet mode stays an option in Settings > System, and "Tablet mode on fold" turns it on when a 2-in-1 is folded back (off by default) (#531).
+- **Navigation**: three button navigation (Back, Home, Overview on the taskbar) is the default for every user, including the live session. Gestures stay an option.
+- **Updates**: the system checks for a new version every 3 hours and shows a notification. "Don't remind me again" hides it until the next version. System updates has a developer mode for test patches signed with your own key (#582).
+- **Add-ons**: a WebView add-on for the microG edition installs Google's Android System WebView, and Developer options > WebView implementation opens again (#584).
+- **Taskbar**: a "Top bar opacity" slider, from clear to solid (#577). The taskbar takes clicks again after closing a full screen image viewer (#486).
+- **Windows**: the file picker opens as a window of its own, centered over the app that asked for a file (#546). Apps get F11 first, so games and players can use it (#573).
+- **Users**: switching users no longer hangs when the interface restarts during the switch (#554), and Meta+Space no longer fails after it (#587).
+- **Accessibility**: Ctrl+Alt+Shift+L saves the logs zip into Download with beeps, and is listed in the keyboard shortcuts (#540). TalkBack speaks the chosen language in setup. Files opens and selects items with TalkBack (#583).
+- **ARM apps**: the libraries of ARM-only apps are always extracted, so they start (#586).
+- **Audio**: the main output plays in float with a limiter before the sound card, so loud mixes no longer clip (#585).
+- **Graphics**: apps that switch between compatible EGL configs no longer fail (#454).
+- **Video**: every H.264 Baseline stream is decoded as Constrained Baseline (#565).
+- **Hardware**: the Surface Laptop 7 shows its battery and charger (#576). Installing on a disk behind a loop device works (#435).
+- **Files**: network shares reconnect at sign-in without crashing (#559).
+- **Diagnostics**: the logs carry the sound card's interrupts (#564).
+- Also has everything in 20261224-2034.
+
 ### 20261224-2034
 
 - **Install ISO**: lineage-pc-combined-20261224-2034.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
