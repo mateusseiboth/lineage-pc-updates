@@ -77,6 +77,24 @@
       "flavors": [
         "microg"
       ]
+    },
+    {
+      "name": "webview",
+      "title": "Android System WebView",
+      "description": {
+        "en": "Google's Android System WebView, from the Googlebook, shows web pages inside apps. It updates from the Aurora Store. Restart to finish.",
+        "pt": "O WebView do sistema Android do Google, do Googlebook, mostra páginas da web dentro dos apps. Atualiza pela Aurora Store. Reinicie para concluir.",
+        "zh": "来自 Googlebook 的 Google Android System WebView，用于在应用内显示网页。通过 Aurora Store 更新。重启后完成安装。"
+      },
+      "version": "149.0.7827.5",
+      "url": "https://download.capivapp.com.br/addon/webview-149.0.7827.5.zip",
+      "size": 227751840,
+      "sha256": "5c95edc553d3f39fc9fcbd482598c73632da080b7de3f72cd1326a974569c695",
+      "android": 17,
+      "arch": "x86_64",
+      "flavors": [
+        "microg"
+      ]
     }
   ],
   "system": {
