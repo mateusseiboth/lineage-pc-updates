@@ -35,6 +35,32 @@ same screen.
 
 ## Changelog
 
+### 20261227-1200
+
+- **Install ISO**: lineage-pc-combined-20261227-1200.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **App volume**: the volume panel lists every app that is playing, each with its own slider. Tap the app's icon to mute or unmute it. Each app keeps its level (#654).
+- **Status bar**: a power icon opens the power options, in every bar layout. On a PC without Wi-Fi hardware the Wi-Fi tile and icon are gone and an Ethernet tile takes their place.
+- **Sign in**: choosing a user shows that user's wallpaper.
+- **Colors**: the system colors follow the signed-in user's wallpaper after a restart and after switching users (#554).
+- **Windows**: maximize stops above the taskbar, for the button, a double click and the shortcut (#606). A maximized window has no shadow, border or rounded corners (#567). The app handle menu and a running app's taskbar menu can move the app to another desk (#486).
+- **Notifications**: the close button on notification cards follows the light and dark theme and works with accessibility services (#606).
+- **Taskbar**: the window previews have a close button on each window (#606). Send to desktop tells you when the home screen is hidden behind other windows (#486).
+- **Desks**: a three-finger swipe can always switch desks, and a four-finger swipe can switch desks instead of Quick Switch. Both are options in Settings > Touchpad, off by default (#486). Ctrl+Meta+mouse wheel switches desks. The fade between desks lasts its full time, and closing Overview back to a desk shows its windows (#486). In the tablet UI, the windows of the active desk go full screen.
+- **Touchpads**: touchpads that send no frame timestamp keep the right gesture timing (#486).
+- **Linux apps**: a window dragged by its own title bar snaps when released at a screen edge (#641). Fcitx5 and other Wayland input methods work in Linux apps (#649).
+- **Files**: other apps' file dialogs show your bookmarks (#486).
+- **ARM apps**: the ARM translator is back to two gears, and 32-bit mappings start at 256 MB, for more stable ARM apps and browsers (#601, #505, #119).
+- **Device for Play Store**: the mobile profile also covers native code and reports an ARM phone without emulator traces. Chosen apps, or every app, can see the ARM processor and a phone GPU. The Galaxy S25 Ultra profile brings its own SoC and GPU (#636, #653).
+- **Graphics**: Chrome and other apps that use native fences run on NVIDIA nv50 and nvc0 cards with nouveau (#588). Old NVIDIA cards translate 16-bit pack instructions (#561). AV1 videos with global motion decode correctly on hardware video (#472, #550).
+- **Video**: H.264 and HEVC input that ends with zero bytes decodes (#531).
+- **Audio**: built-in sound cards keep two buffers of audio ready, so a busy system is less likely to crackle (#603). A codec's built-in microphone is used instead of an AMD card that only has the name DMIC (#650). The built-in microphone has a hum filter and a level control (#514).
+- **Cameras**: taking a photo with a software ISP camera no longer crashes the camera, and its white balance keeps its estimate (#558). Camera compatibility mode checks the app's own window mode (#558).
+- **Wi-Fi and Bluetooth**: Broadcom Wi-Fi on x86 boards and tablets finds its NVRAM file, and the Mi Pad 2 gets its Bluetooth patch (#579).
+- **Hyper-V**: the Hyper-V mouse works as a touch screen, like QEMU's tablet (#594).
+- **Keyboard**: the system can control every keyboard backlight (#486). App launch shortcuts no longer crash the system at start (#638).
+- **Diagnostics**: the logs carry the open sound devices and whether a playback stream ran dry (#603).
+- Also has everything in 20261226-1213.
+
 ### 20261226-1213
 
 - **Install ISO**: lineage-pc-combined-20261226-1213.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
