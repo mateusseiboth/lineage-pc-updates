@@ -35,6 +35,26 @@ same screen.
 
 ## Changelog
 
+### 20261228-1403
+
+- **Install ISO**: lineage-pc-combined-20261228-1403.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Full screen**: the taskbar no longer flashes over a window in F11 whose app hides its bars, such as image viewers, video players and games (#606). The Start menu brings the taskbar with it over a window in full screen (#606). New option, off by default: System > Window buttons in full screen shows the window's minimize, restore and close buttons while the pointer is in the top right corner (#531).
+- **Taskbar**: new option, off by default, to auto hide the taskbar only while a window is maximized (thanks to andymenard). The bar no longer keeps an invisible blur under it while it is opaque, which saves GPU work during video (#681).
+- **Desktop**: widgets move with a mouse or touchpad press and drag (#606). A window opened through another app in full screen, such as an image viewer picked from Files, opens at a normal window size (#648). With the Start menu set to themed icons, its categories and folders follow them too (#606).
+- **Status bar**: in the two bars layout of the tablet UI, the app handle at the top is visible and can be tapped (#648). New option to hide the power icon on the bar (#648).
+- **Display**: Scale gets 80% and 90%; a size set with Display size shows as Custom (#670). Linux apps stay sharp below 100% (#670). The refresh rate you pick is now a ceiling, so a video can run at a lower rate and use less battery (#681).
+- **Keyboard light**: turning it off with Fn+Space keeps it off until you turn it on again (#648).
+- **Lock screen and rotation (Lenovo Miix 510)**: the lower half of the portrait lock screen responds to touch after a landscape start, auto rotation keeps working after sleep, and the Home bar keeps all its pinned apps in portrait with the tablet UI (#651).
+- **Key Mapper**: buttons can be half the old smallest size, the arrow keys move the selected button, and mapped keys under the "Key mapping on" note work while it shows (#673).
+- **Games**: instant replay now has a software encoder option, for graphics cards without a video encoder (#669). ARM games that ran out of 32-bit address space get more room (#119, #664).
+- **Graphics**: System > Graphics shows NVIDIA options when the card runs on nouveau: reclocking for GTX 600 and 700, Vulkan for GTX 600 to GTX 10, OpenGL through Zink for RTX 20 to 40, all off by default. Vulkan on Intel HD 2500 to 5000 is now an option, off by default (#664). Zink works on newer NVIDIA cards (#682). On Intel laptops with a 60/120 Hz panel the screen no longer goes black while typing, and variable refresh stays on (#661). While variable refresh is on, the screen follows the display's own timing (#681). Video calls no longer show green flashes on Intel graphics (#558). Far terrain and some textures no longer show purple lines on AMD Vulkan (#643). VMware and VirtualBox no longer crash on some videos (#672).
+- **Hardware**: Xiaomi Mi Pad 2 sound and battery, and its Bluetooth firmware downloads through a mirror where GitHub is blocked (#579). Surface Go 4 and Surface Pro 9 camera pictures are no longer mirrored, and the rear camera is no longer upside down in portrait (#558). Apple MacBook10,1 sleeps and wakes (#677), and its touchpad no longer crashes on click (#676). NVIDIA cards survive sleep when GSP does not come back (#560). Gateway GWTC116-2 touchscreen and tablet mode, Acer Spin 311 sound (#671), MediaTek MT7927 Bluetooth (#665).
+- **Apps**: Quetta and other Chromium browsers running through the ARM translation no longer stay on a blank page (#601). The Terminal scrolls with a two-finger touchpad swipe (#679).
+- **Installer**: when Continue can't go on, the message is read out by TalkBack and the page moves to it (#603).
+- **Phone as touchpad**: CapivaConnect can use your phone as a touchpad and keyboard.
+- **Other**: the default wallpaper is new, and the wallpaper picker shows the LineageOS wallpapers (#264). The NVIDIA entry was removed from the boot menu. Linux apps can use Android's title bar, off by default (thanks to andymenard). The diagnostics report says which PC options were on. A driver that fails at start is tried once instead of in a loop, which kept one CPU core busy on some Dell laptops (#606).
+- Also has everything in 20261227-2101.
+
 ### 20261227-2101
 
 - **Install ISO**: lineage-pc-combined-20261227-2101.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
