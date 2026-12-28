@@ -35,6 +35,21 @@ same screen.
 
 ## Changelog
 
+### 20261227-2101
+
+- **Install ISO**: lineage-pc-combined-20261227-2101.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Full screen**: with F11 the taskbar stays hidden for as long as the window is full screen, and leaving full screen brings the whole taskbar back. F11 also works on a maximized window while the taskbar auto hides (#606).
+- **Taskbar**: the window preview stays open while the pointer is on a window's close button (#606). A running app's menu wraps its icon row, so Minimize and Close always show (#486). With auto hide, the pointer at the bottom edge brings the taskbar back over apps that hide their bars (#606). A second click on the Start button right after the first no longer closes the menu again (#606).
+- **Start menu**: app icons follow the chosen icon shape (#606). In Edit mode, apps in a folder can be put in another order by dragging (#606).
+- **Desks**: with the four-finger option on, a sideways four-finger swipe switches desks with the same fade as three fingers, instead of Quick Switch (#486). Leaving the tablet UI puts the desk's windows back where they were, and minimized ones stay minimized (#486).
+- **Key Mapper**: each control button in the editor says what it does when you hover over it or hold it (#606).
+- **Task Manager**: shows the GPU's shared memory (GTT) next to the dedicated one (#660).
+- **Cameras**: closing a camera no longer hangs, and the OV8865 lens gets its device node (#558). Hardware H.264 decoding frees unused pictures before storing a new one, and the H.264 encoder takes a new frame rate while it runs (#558).
+- **Graphics**: ASTC textures on AMD get the right layout for non-compressed views (#643).
+- **Lock screen**: the desktop status bar stays touchable on the lock screen (#651).
+- **Diagnostics**: each logcat buffer keeps 4 MiB, the Shell no longer floods logcat with the recent tasks list, and the report carries the taskbar, desktop mode and input method dumps, so a report keeps the minutes before a problem (#606).
+- Also has everything in 20261227-1200.
+
 ### 20261227-1200
 
 - **Install ISO**: lineage-pc-combined-20261227-1200.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
