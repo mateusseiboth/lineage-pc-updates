@@ -60,13 +60,13 @@
         "pt": "Serviços do Google Play, a Play Store, o Chrome, o WebView do sistema Android e os outros apps do Google da edição com os apps do Google. Substitui o microG e inclui os add-ons do Chrome e do WebView. Reinicie para concluir.",
         "zh": "Google 应用版包含的 Google Play 服务、Play 商店、Chrome、Android System WebView 及其他 Google 应用。将替换 microG 并包含 Chrome 和 WebView 附加组件。重启后完成安装。"
       },
-      "version": "20261227-1200",
-      "url": "https://download.capivapp.com.br/addon/google-apps-20261227-1200-1798389531.zip",
+      "version": "20261227-2101",
+      "url": "https://download.capivapp.com.br/addon/google-apps-20261227-2101-1798421998.zip",
       "size": 1564075188,
-      "sha256": "ecc8f53b293bd731c66f3d5970822854b934958094239fe68c9da0dba807407a",
+      "sha256": "d87624fa35f09b431c113cbad031067d44d9017ca72fe0a38989c4d56c1646e6",
       "android": 17,
       "arch": "x86_64",
-      "build": "1798389531",
+      "build": "1798421998",
       "flavors": [
         "microg"
       ]
