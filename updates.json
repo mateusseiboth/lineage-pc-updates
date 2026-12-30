@@ -26,6 +26,28 @@
       ]
     },
     {
+      "name": "gemini",
+      "title": "Gemini",
+      "description": {
+        "en": "Gemini, Google's assistant, and Magic Pointer, as on a Googlebook. Needs the Google apps add-on. Restart to finish.",
+        "pt": "O Gemini, assistente do Google, e o Magic Pointer, como no Googlebook. Precisa do add-on dos apps do Google. Reinicie para concluir.",
+        "zh": "Gemini（Google 的助理）和 Magic Pointer，与 Googlebook 上的一样。需要 Google 应用附加组件。重启后完成安装。"
+      },
+      "version": "20261229-2204",
+      "url": "https://download.capivapp.com.br/addon/gemini-20261229-2204-1798579849.zip",
+      "size": 938419117,
+      "sha256": "13c6b4dd7ef9dcc714e6718d0fe56d716c14636a903d6160ee5f7491a1eb4b50",
+      "android": 17,
+      "arch": "x86_64",
+      "build": "1798579849",
+      "requires": [
+        "google-apps"
+      ],
+      "flavors": [
+        "microg"
+      ]
+    },
+    {
       "name": "google-apps",
       "title": "Google apps",
       "description": {
