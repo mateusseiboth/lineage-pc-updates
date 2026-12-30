@@ -55,6 +55,7 @@ same screen.
 - **Power and disks**: fan control, automatic power profile on battery, adaptive charging (off by default), SSD and battery health warnings, firmware updates through LVFS in System updates (off by default).
 - **Hardware**: Xbox Wireless Adapters work, with their firmware downloaded the first time one is plugged in (#704). Internal and USB CD and DVD drives mount data discs (#707). ALPS touchpads keep two-finger scrolling steady (#703). NVIDIA cards on nouveau offer the RGBA formats apps ask for (#703). The RTX 5060 graphics allocator no longer restarts in a loop (#682). AMD: the screen no longer drops to a few frames per second after waking with variable refresh on (#681). Dell Latitude E6430 goes to sleep with a USB mouse connected (#696).
 - **Other**: the Russian translation now covers the Settings and taskbar texts (thanks to abdurrohmanc1k-usm). Device for Play Store's ARM and GPU lists offer every app (#561).
+- **Fixes from test patches**: Hyper-V shows the mouse pointer and the wheel scrolls (#594). The Terminal scrolls with a two-finger touchpad swipe (#679). Apps that use the old camera API, like Shopee's face check, open the camera (#691). ARM apps that call between memory regions no longer crash (#700). Passwords opens on the Google apps edition (#683). Window buttons in full screen work with the pointer in the top right corner (#531). The Key mapper's aim has an update interval and priority (#695).
 - Also has everything in 20261228-1403.
 
 ### 20261228-1403
