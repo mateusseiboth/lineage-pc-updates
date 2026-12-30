@@ -35,6 +35,28 @@ same screen.
 
 ## Changelog
 
+### 20261229-2204
+
+- **Install ISO**: lineage-pc-combined-20261229-2204.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Gemini add-on**: new add-on for the Google apps edition, with Gemini and Google's Magic Pointer. It needs the Google apps add-on and installs from System updates > Add-ons.
+- **Boot**: LineageOS's boot animation now shows the boot stage and a progress bar on top. The text boot log stays as an option in Settings > System > Boot log.
+- **CapivaConnect**: the phone can show the PC screen and control it with touch, after you allow it on the PC (a phone can be remembered). When the PC has no network, it offers to connect through the phone's hotspot. Phone app 0.4.0.
+- **Sound**: a sound panel from its own speaker icon on the status bar: pick the output and the microphone, set each microphone's sensitivity with a level test, and give each app its own volume and output. The PC can work as a Bluetooth speaker for phones, tablets and laptops (#612). Studio mic noise cancellation, off by default. The internal microphone records on laptops whose headset jack has no presence detect, such as the ASUS VivoBook 15 (#701). MacBook10,1 built-in speakers, headphone switching and headset microphone (#678).
+- **Privacy**: App lock with its own password; locked apps hide their content in Overview, taskbar previews and Alt+Tab. USB protection blocks new USB devices while the screen is locked, except keyboards and mice, off by default.
+- **PDF and images**: fill PDF forms, select text, highlight, draw, add notes and sign (drawn or typed). Text in images and screenshots can be read with Ctrl+T, offline after a one-time download of the language data.
+- **Screenshots**: draw on the screen while taking the shot.
+- **Sharing**: Quick Share for the microG edition (visibility off until turned on for 10 minutes). Share folders on the network (SMB) and the printer (AirPrint and Mopria). Receive DLNA casts and Miracast mirroring. Older network scanners (WSD), as an option.
+- **Smart pointer**: for the microG edition, shake the pointer or press Meta+G and act on what's under it (copy, search, translate, define, share, read text in an image). Off by default.
+- **Desktop**: window layouts on the maximize button, system widgets, folders on the taskbar, notification counts on app icons, the file picker as a dialog over the app, a screensaver with clock and photos, Caffeine with no time limit on the first tap, restart to Windows from the power menu. Virtual desks show and can be managed in Overview (#705). Overview no longer comes up empty after minimizing every window (#681). The taskbar stays hidden over full screen video and images that the app put in full screen, and Roblox in F11 keeps the full screen size (#606). Themed icons fill their shape like the others (#606). Games no longer turn gray after a key press because of the focus highlight (#706).
+- **Files**: a cleaner right click menu and an encrypted vault folder.
+- **Linux apps**: every device by default (graphics cards, USB, serial ports, controllers, cameras), switchable per container. Each audio device and microphone shows up in Linux. A Linux App Store with Flathub, package updates with a notification (off by default), containers can start with systemd (off by default), passwords kept by the keyring, Google Antigravity can use a container (thanks to ionstorm66). The extra ISO keys type their own characters in Linux windows (#702).
+- **Games**: performance overlay (FPS, CPU, GPU, temperatures), the Key mapper sends the aim with the real timing, and Device for Play Store has a Galaxy S25 Ultra profile.
+- **Network**: WireGuard built in (.conf or QR code, per app, always on). The network manager shows speeds and active apps again. Wi-Fi Direct and LE Audio on supported hardware.
+- **Power and disks**: fan control, automatic power profile on battery, adaptive charging (off by default), SSD and battery health warnings, firmware updates through LVFS in System updates (off by default).
+- **Hardware**: Xbox Wireless Adapters work, with their firmware downloaded the first time one is plugged in (#704). Internal and USB CD and DVD drives mount data discs (#707). ALPS touchpads keep two-finger scrolling steady (#703). NVIDIA cards on nouveau offer the RGBA formats apps ask for (#703). The RTX 5060 graphics allocator no longer restarts in a loop (#682). AMD: the screen no longer drops to a few frames per second after waking with variable refresh on (#681). Dell Latitude E6430 goes to sleep with a USB mouse connected (#696).
+- **Other**: the Russian translation now covers the Settings and taskbar texts (thanks to abdurrohmanc1k-usm). Device for Play Store's ARM and GPU lists offer every app (#561).
+- Also has everything in 20261228-1403.
+
 ### 20261228-1403
 
 - **Install ISO**: lineage-pc-combined-20261228-1403.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
