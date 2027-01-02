@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20270102-0609
+
+- **Install ISO**: lineage-pc-combined-20270102-0609.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Includes every patch published for 20261231-1602** (jan1-v4, jan1b-v3, jan1d-v4, jan1e-v3, jan1f-v2, jan1p, jan2a, jan2b). The update removes the installed patches, and their fixes are in it.
+- **Keyboard**: Volume up, Volume down and Power menu can get shortcuts in Settings > System > Keyboard > Keyboard shortcuts, none by default. The Power menu row offers Ctrl+Alt+Del in one tap (#787, #788). Alt and the brightness keys set the keyboard backlight (#785).
+- **Desktop**: windows without shadows or borders when maximized, and an option for every window in Taskbar settings, off by default (#800, updates #37). Plain windows are drawn only where they show, which helps older graphics (#800). The PC taskbar keeps its apps while an assistant window shows, and the Wi-Fi list and the PIN pad are readable with the monochrome theme (#687). Taskbar folders can be dragged and match the app icon size (#606). A pinned Linux app goes away when its container is deleted (#799). The back gesture works in desktop windows again (#793).
+- **Displays**: the sign-in screen shows on every screen, so a dark laptop panel no longer hides it (#682).
+- **Storage**: the storage total no longer counts the system layer as a second disk (#803).
+- **Files**: play and rip audio CDs, and data discs inserted after boot mount (#707). SFTP connects again, Nextcloud in a subfolder, WebDAV over HTTPS on any port, and a server's own certificate is trusted after you confirm its fingerprint (#798). Host names editor in the network manager, with the ad blocker on or off.
+- **Linux apps**: .deb games open from their icon, sound and microphone work on Ubuntu 22.04 without keeping the PC awake, portals work on older distributions, and Backspace works in the on-screen keyboard (#794). The display options Layer caching, Idle timer and ADPF take effect after a restart (updates #37).
+- **Hardware**: cameras work after sleep on TPS68470 laptops (#783). EXO WinArt WP13 touchscreen firmware and screen orientation (#779). MediaTek MT7630E Bluetooth (#804). Pixelbook speakers, headset, touchpad and keyboard backlight (#785). Intel 7265 and older Intel Bluetooth find classic devices while scanning (#553). Wi-Fi Direct on more adapters, rtw89 too (#789). Firmware "Check for updates" works and says why it failed (#797). No magenta blocks in browsers on AMD Raven graphics (#792). Windows drawn by the CPU no longer slant on NVIDIA Fermi cards (#703). The Realtek Bluetooth headset log now records the microphone level (#796).
+- **Diagnostics**: memory shows the same figures as Task Manager, and the battery level never passes 100% (#703).
+- **System**: Restart to Windows works while firmware updates are on (#781). Google apps add-on updates install in the same apply (#790). One Recorder with Google apps (#777). Aim switch per game in Key mapper (#782). Low-memory kills only hit the apps cached the longest (#749).
+
 ### 20261229-2204
 
 - **Install ISO**: lineage-pc-combined-20261229-2204.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
